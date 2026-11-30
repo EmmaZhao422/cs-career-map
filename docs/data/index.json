@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-23T21:31:48+00:00",
+  "generated_at": "2026-11-30T22:42:38+00:00",
   "demo": false,
   "notice": null,
   "tiers": {
@@ -12,35 +12,35 @@
       "id": "ai-engineer",
       "title": "AI Engineer",
       "blurb": "Builds products on top of machine learning models and LLMs.",
-      "postings": 167,
-      "companies": 48,
+      "postings": 171,
+      "companies": 51,
       "entry_postings": 9,
       "entry_companies": 8,
       "top_skills": [
         {
           "name": "Python",
-          "pct": 72.5,
-          "company_pct": 85.4
+          "pct": 73.1,
+          "company_pct": 86.3
         },
         {
           "name": "LLMs",
-          "pct": 67.7,
-          "company_pct": 85.4
+          "pct": 67.8,
+          "company_pct": 86.3
         },
         {
           "name": "Machine learning",
           "pct": 76.0,
-          "company_pct": 81.2
+          "company_pct": 80.4
         },
         {
           "name": "AI agents",
-          "pct": 37.7,
-          "company_pct": 60.4
+          "pct": 38.6,
+          "company_pct": 62.7
         },
         {
           "name": "PyTorch",
-          "pct": 34.1,
-          "company_pct": 50.0
+          "pct": 34.5,
+          "company_pct": 49.0
         }
       ]
     },
@@ -48,35 +48,35 @@
       "id": "data-analyst",
       "title": "Data Analyst",
       "blurb": "Turns raw data into answers a team can act on.",
-      "postings": 24,
-      "companies": 16,
-      "entry_postings": 4,
-      "entry_companies": 4,
+      "postings": 26,
+      "companies": 17,
+      "entry_postings": 5,
+      "entry_companies": 5,
       "top_skills": [
         {
           "name": "SQL & relational databases",
-          "pct": 95.8,
+          "pct": 92.3,
           "company_pct": 100.0
         },
         {
           "name": "Dashboards & reporting",
-          "pct": 75.0,
-          "company_pct": 87.5
+          "pct": 76.9,
+          "company_pct": 88.2
         },
         {
           "name": "Python",
-          "pct": 62.5,
-          "company_pct": 81.2
+          "pct": 61.5,
+          "company_pct": 82.4
         },
         {
           "name": "Statistics",
-          "pct": 54.2,
-          "company_pct": 68.8
+          "pct": 53.8,
+          "company_pct": 70.6
         },
         {
           "name": "Data visualization",
-          "pct": 50.0,
-          "company_pct": 62.5
+          "pct": 53.8,
+          "company_pct": 64.7
         }
       ]
     },
@@ -84,35 +84,35 @@
       "id": "software-engineer",
       "title": "Software Engineer",
       "blurb": "Designs, writes and ships the code behind a product.",
-      "postings": 759,
-      "companies": 90,
-      "entry_postings": 103,
-      "entry_companies": 39,
+      "postings": 810,
+      "companies": 92,
+      "entry_postings": 106,
+      "entry_companies": 40,
       "top_skills": [
         {
           "name": "Python",
           "pct": 52.3,
-          "company_pct": 75.6
+          "company_pct": 77.2
         },
         {
           "name": "AWS",
-          "pct": 22.9,
-          "company_pct": 71.1
+          "pct": 23.0,
+          "company_pct": 71.7
         },
         {
           "name": "Observability & monitoring",
-          "pct": 22.9,
-          "company_pct": 67.8
+          "pct": 23.6,
+          "company_pct": 69.6
         },
         {
           "name": "Distributed systems",
-          "pct": 32.0,
-          "company_pct": 65.6
+          "pct": 32.7,
+          "company_pct": 67.4
         },
         {
-          "name": "Kubernetes",
-          "pct": 30.7,
-          "company_pct": 65.6
+          "name": "SQL & relational databases",
+          "pct": 28.3,
+          "company_pct": 67.4
         }
       ]
     }

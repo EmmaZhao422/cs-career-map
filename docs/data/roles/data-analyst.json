@@ -11,25 +11,25 @@
     "tableau"
   ],
   "demo": false,
-  "postings": 24,
-  "listings": 30,
-  "companies": 16,
-  "entry_postings": 4,
-  "entry_companies": 4,
+  "postings": 26,
+  "listings": 33,
+  "companies": 17,
+  "entry_postings": 5,
+  "entry_companies": 5,
   "top_company": "Veeva",
-  "top_company_share": 16.7,
+  "top_company_share": 15.4,
   "last_seen_from": "2026-11-21",
-  "last_seen_to": "2026-11-23",
+  "last_seen_to": "2026-11-30",
   "skills": [
     {
       "id": "sql",
       "name": "SQL & relational databases",
       "category": "Languages",
-      "count": 23,
-      "pct": 95.8,
+      "count": 24,
+      "pct": 92.3,
       "company_pct": 100.0,
       "tier": "most",
-      "companies": 16,
+      "companies": 17,
       "entry_count": 4,
       "entry_companies": 4
     },
@@ -37,35 +37,35 @@
       "id": "dashboards",
       "name": "Dashboards & reporting",
       "category": "Analysis",
-      "count": 18,
-      "pct": 75.0,
-      "company_pct": 87.5,
+      "count": 20,
+      "pct": 76.9,
+      "company_pct": 88.2,
+      "tier": "most",
+      "companies": 15,
+      "entry_count": 5,
+      "entry_companies": 5
+    },
+    {
+      "id": "cross-functional",
+      "name": "Working with non-engineers",
+      "category": "Working with people",
+      "count": 19,
+      "pct": 73.1,
+      "company_pct": 82.4,
       "tier": "most",
       "companies": 14,
       "entry_count": 4,
       "entry_companies": 4
     },
     {
-      "id": "cross-functional",
-      "name": "Working with non-engineers",
-      "category": "Working with people",
-      "count": 17,
-      "pct": 70.8,
-      "company_pct": 81.2,
-      "tier": "most",
-      "companies": 13,
-      "entry_count": 3,
-      "entry_companies": 3
-    },
-    {
       "id": "python",
       "name": "Python",
       "category": "Languages",
-      "count": 15,
-      "pct": 62.5,
-      "company_pct": 81.2,
+      "count": 16,
+      "pct": 61.5,
+      "company_pct": 82.4,
       "tier": "most",
-      "companies": 13,
+      "companies": 14,
       "entry_count": 1,
       "entry_companies": 1
     },
@@ -73,11 +73,11 @@
       "id": "statistics",
       "name": "Statistics",
       "category": "Analysis",
-      "count": 13,
-      "pct": 54.2,
-      "company_pct": 68.8,
+      "count": 14,
+      "pct": 53.8,
+      "company_pct": 70.6,
       "tier": "most",
-      "companies": 11,
+      "companies": 12,
       "entry_count": 2,
       "entry_companies": 2
     },
@@ -85,47 +85,47 @@
       "id": "data-visualization",
       "name": "Data visualization",
       "category": "Analysis",
-      "count": 12,
-      "pct": 50.0,
-      "company_pct": 62.5,
+      "count": 14,
+      "pct": 53.8,
+      "company_pct": 64.7,
       "tier": "most",
-      "companies": 10,
-      "entry_count": 3,
-      "entry_companies": 3
+      "companies": 11,
+      "entry_count": 4,
+      "entry_companies": 4
     },
     {
       "id": "communication",
       "name": "Written & verbal communication",
       "category": "Working with people",
-      "count": 12,
+      "count": 13,
       "pct": 50.0,
-      "company_pct": 50.0,
+      "company_pct": 52.9,
       "tier": "many",
-      "companies": 8,
+      "companies": 9,
       "entry_count": 0,
       "entry_companies": 0
-    },
-    {
-      "id": "excel",
-      "name": "Excel / spreadsheets",
-      "category": "Analysis",
-      "count": 8,
-      "pct": 33.3,
-      "company_pct": 43.8,
-      "tier": "many",
-      "companies": 7,
-      "entry_count": 1,
-      "entry_companies": 1
     },
     {
       "id": "tableau",
       "name": "Tableau",
       "category": "Analysis",
-      "count": 8,
-      "pct": 33.3,
-      "company_pct": 43.8,
+      "count": 10,
+      "pct": 38.5,
+      "company_pct": 47.1,
       "tier": "many",
-      "companies": 7,
+      "companies": 8,
+      "entry_count": 3,
+      "entry_companies": 3
+    },
+    {
+      "id": "excel",
+      "name": "Excel / spreadsheets",
+      "category": "Analysis",
+      "count": 9,
+      "pct": 34.6,
+      "company_pct": 47.1,
+      "tier": "many",
+      "companies": 8,
       "entry_count": 2,
       "entry_companies": 2
     },
@@ -133,33 +133,45 @@
       "id": "data-pipelines",
       "name": "Data pipelines (ETL)",
       "category": "Data engineering",
-      "count": 8,
-      "pct": 33.3,
-      "company_pct": 37.5,
+      "count": 9,
+      "pct": 34.6,
+      "company_pct": 41.2,
       "tier": "many",
-      "companies": 6,
+      "companies": 7,
       "entry_count": 2,
       "entry_companies": 2
+    },
+    {
+      "id": "looker",
+      "name": "Looker",
+      "category": "Analysis",
+      "count": 7,
+      "pct": 26.9,
+      "company_pct": 41.2,
+      "tier": "many",
+      "companies": 7,
+      "entry_count": 1,
+      "entry_companies": 1
     },
     {
       "id": "data-modeling",
       "name": "Data modeling",
       "category": "Data engineering",
       "count": 6,
-      "pct": 25.0,
-      "company_pct": 37.5,
+      "pct": 23.1,
+      "company_pct": 35.3,
       "tier": "many",
       "companies": 6,
       "entry_count": 1,
       "entry_companies": 1
     },
     {
-      "id": "looker",
-      "name": "Looker",
-      "category": "Analysis",
+      "id": "data-warehouse",
+      "name": "Data warehouses",
+      "category": "Data engineering",
       "count": 6,
-      "pct": 25.0,
-      "company_pct": 37.5,
+      "pct": 23.1,
+      "company_pct": 35.3,
       "tier": "many",
       "companies": 6,
       "entry_count": 1,
@@ -170,32 +182,20 @@
       "name": "AI agents",
       "category": "AI & ML",
       "count": 5,
-      "pct": 20.8,
-      "company_pct": 31.2,
-      "tier": "many",
+      "pct": 19.2,
+      "company_pct": 29.4,
+      "tier": "some",
       "companies": 5,
       "entry_count": 0,
       "entry_companies": 0
-    },
-    {
-      "id": "data-warehouse",
-      "name": "Data warehouses",
-      "category": "Data engineering",
-      "count": 5,
-      "pct": 20.8,
-      "company_pct": 31.2,
-      "tier": "many",
-      "companies": 5,
-      "entry_count": 1,
-      "entry_companies": 1
     },
     {
       "id": "ab-testing",
       "name": "A/B testing",
       "category": "Analysis",
       "count": 6,
-      "pct": 25.0,
-      "company_pct": 25.0,
+      "pct": 23.1,
+      "company_pct": 23.5,
       "tier": "some",
       "companies": 4,
       "entry_count": 2,
@@ -206,8 +206,8 @@
       "name": "dbt",
       "category": "Data engineering",
       "count": 4,
-      "pct": 16.7,
-      "company_pct": 25.0,
+      "pct": 15.4,
+      "company_pct": 23.5,
       "tier": "some",
       "companies": 4,
       "entry_count": 1,
@@ -218,8 +218,8 @@
       "name": "Machine learning",
       "category": "AI & ML",
       "count": 4,
-      "pct": 16.7,
-      "company_pct": 25.0,
+      "pct": 15.4,
+      "company_pct": 23.5,
       "tier": "some",
       "companies": 4,
       "entry_count": 0,
@@ -230,8 +230,8 @@
       "name": "R",
       "category": "Languages",
       "count": 4,
-      "pct": 16.7,
-      "company_pct": 18.8,
+      "pct": 15.4,
+      "company_pct": 17.6,
       "tier": "some",
       "companies": 3,
       "entry_count": 0,
@@ -242,8 +242,20 @@
       "name": "Airflow",
       "category": "Data engineering",
       "count": 3,
-      "pct": 12.5,
-      "company_pct": 18.8,
+      "pct": 11.5,
+      "company_pct": 17.6,
+      "tier": "some",
+      "companies": 3,
+      "entry_count": 0,
+      "entry_companies": 0
+    },
+    {
+      "id": "power-bi",
+      "name": "Power BI",
+      "category": "Analysis",
+      "count": 3,
+      "pct": 11.5,
+      "company_pct": 17.6,
       "tier": "some",
       "companies": 3,
       "entry_count": 0,
@@ -254,8 +266,8 @@
       "name": "Concurrency",
       "category": "CS fundamentals",
       "count": 2,
-      "pct": 8.3,
-      "company_pct": 12.5,
+      "pct": 7.7,
+      "company_pct": 11.8,
       "tier": "some",
       "companies": 2,
       "entry_count": 0,
@@ -266,8 +278,8 @@
       "name": "Data structures & algorithms",
       "category": "CS fundamentals",
       "count": 2,
-      "pct": 8.3,
-      "company_pct": 12.5,
+      "pct": 7.7,
+      "company_pct": 11.8,
       "tier": "some",
       "companies": 2,
       "entry_count": 0,
@@ -278,8 +290,8 @@
       "name": "Git",
       "category": "Tools",
       "count": 2,
-      "pct": 8.3,
-      "company_pct": 12.5,
+      "pct": 7.7,
+      "company_pct": 11.8,
       "tier": "some",
       "companies": 2,
       "entry_count": 0,
@@ -290,8 +302,8 @@
       "name": "LLMs",
       "category": "AI & ML",
       "count": 2,
-      "pct": 8.3,
-      "company_pct": 12.5,
+      "pct": 7.7,
+      "company_pct": 11.8,
       "tier": "some",
       "companies": 2,
       "entry_count": 0,
@@ -302,20 +314,8 @@
       "name": "pandas / NumPy",
       "category": "Analysis",
       "count": 2,
-      "pct": 8.3,
-      "company_pct": 12.5,
-      "tier": "some",
-      "companies": 2,
-      "entry_count": 0,
-      "entry_companies": 0
-    },
-    {
-      "id": "power-bi",
-      "name": "Power BI",
-      "category": "Analysis",
-      "count": 2,
-      "pct": 8.3,
-      "company_pct": 12.5,
+      "pct": 7.7,
+      "company_pct": 11.8,
       "tier": "some",
       "companies": 2,
       "entry_count": 0,
@@ -326,8 +326,8 @@
       "name": "Product analytics tools",
       "category": "Analysis",
       "count": 2,
-      "pct": 8.3,
-      "company_pct": 12.5,
+      "pct": 7.7,
+      "company_pct": 11.8,
       "tier": "some",
       "companies": 2,
       "entry_count": 1,
@@ -338,8 +338,8 @@
       "name": "Prompt engineering",
       "category": "AI & ML",
       "count": 2,
-      "pct": 8.3,
-      "company_pct": 12.5,
+      "pct": 7.7,
+      "company_pct": 11.8,
       "tier": "some",
       "companies": 2,
       "entry_count": 0,
@@ -350,8 +350,8 @@
       "name": "Agile & Scrum",
       "category": "Working with people",
       "count": 1,
-      "pct": 4.2,
-      "company_pct": 6.2,
+      "pct": 3.8,
+      "company_pct": 5.9,
       "tier": "rare",
       "companies": 1,
       "entry_count": 1,
@@ -362,8 +362,8 @@
       "name": "Linux & command line",
       "category": "Tools",
       "count": 1,
-      "pct": 4.2,
-      "company_pct": 6.2,
+      "pct": 3.8,
+      "company_pct": 5.9,
       "tier": "rare",
       "companies": 1,
       "entry_count": 0,
@@ -374,8 +374,8 @@
       "name": "Model deployment (MLOps)",
       "category": "AI & ML",
       "count": 1,
-      "pct": 4.2,
-      "company_pct": 6.2,
+      "pct": 3.8,
+      "company_pct": 5.9,
       "tier": "rare",
       "companies": 1,
       "entry_count": 0,
@@ -386,8 +386,8 @@
       "name": "RAG & vector search",
       "category": "AI & ML",
       "count": 1,
-      "pct": 4.2,
-      "company_pct": 6.2,
+      "pct": 3.8,
+      "company_pct": 5.9,
       "tier": "rare",
       "companies": 1,
       "entry_count": 0,
@@ -398,8 +398,8 @@
       "name": "Scala",
       "category": "Languages",
       "count": 1,
-      "pct": 4.2,
-      "company_pct": 6.2,
+      "pct": 3.8,
+      "company_pct": 5.9,
       "tier": "rare",
       "companies": 1,
       "entry_count": 0,
@@ -410,8 +410,8 @@
       "name": "scikit-learn",
       "category": "AI & ML",
       "count": 1,
-      "pct": 4.2,
-      "company_pct": 6.2,
+      "pct": 3.8,
+      "company_pct": 5.9,
       "tier": "rare",
       "companies": 1,
       "entry_count": 0,
@@ -422,8 +422,8 @@
       "name": "Spark",
       "category": "Data engineering",
       "count": 1,
-      "pct": 4.2,
-      "company_pct": 6.2,
+      "pct": 3.8,
+      "company_pct": 5.9,
       "tier": "rare",
       "companies": 1,
       "entry_count": 0,
@@ -434,8 +434,8 @@
       "name": "System design",
       "category": "CS fundamentals",
       "count": 1,
-      "pct": 4.2,
-      "company_pct": 6.2,
+      "pct": 3.8,
+      "company_pct": 5.9,
       "tier": "rare",
       "companies": 1,
       "entry_count": 0,
@@ -449,6 +449,10 @@
     ],
     [
       "HelloFresh",
+      2
+    ],
+    [
+      "Lucid Motors",
       2
     ],
     [
@@ -466,6 +470,10 @@
     [
       "Stripe",
       2
+    ],
+    [
+      "Braze",
+      1
     ],
     [
       "Cloudflare",
@@ -488,10 +496,6 @@
       1
     ],
     [
-      "Lucid Motors",
-      1
-    ],
-    [
       "N26",
       1
     ],
@@ -510,12 +514,21 @@
   ],
   "sample": [
     {
+      "company": "Braze",
+      "title": "People Data Analyst",
+      "url": "https://job-boards.greenhouse.io/braze/jobs/8400082",
+      "location": "Chicago",
+      "level": "open",
+      "last_seen": "2026-11-30",
+      "phd": false
+    },
+    {
       "company": "Cloudflare",
       "title": "Data Analyst",
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8109620?gh_jid=8109620",
       "location": "Hybrid",
       "level": "open",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "phd": false
     },
     {
@@ -542,7 +555,7 @@
       "url": "https://job-boards.greenhouse.io/flexport/jobs/8040985",
       "location": "Shanghai, China",
       "level": "open",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "phd": false
     },
     {
@@ -551,7 +564,7 @@
       "url": "https://job-boards.greenhouse.io/gocardless/jobs/8190692",
       "location": "Riga, Latvia",
       "level": "entry",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "phd": false
     },
     {
@@ -560,7 +573,7 @@
       "url": "https://careers.hellofresh.com/global/en/job/7387627?gh_jid=7387627",
       "location": "Manila, Manila, Philippines",
       "level": "open",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "phd": false
     },
     {
@@ -569,7 +582,16 @@
       "url": "https://careers.hellofresh.com/global/en/job/7704587?gh_jid=7704587",
       "location": "Paris, Paris, France",
       "level": "entry",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
+      "phd": false
+    },
+    {
+      "company": "Lucid Motors",
+      "title": "Business Analyst Intern",
+      "url": "https://lucidmotors.com/careers/search/5306854007?gh_jid=5306854007",
+      "location": "Amsterdam, NH",
+      "level": "entry",
+      "last_seen": "2026-11-30",
       "phd": false
     },
     {
@@ -578,7 +600,7 @@
       "url": "https://lucidmotors.com/careers/search/4924654007?gh_jid=4924654007",
       "location": "King Abdullah Economic City, 02",
       "level": "open",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "phd": false
     },
     {
@@ -587,7 +609,7 @@
       "url": "https://job-boards.greenhouse.io/gomotive/jobs/8925908002",
       "location": "Hybrid - Lahore; Remote - Islamabad",
       "level": "open",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "phd": false
     },
     {
@@ -596,7 +618,7 @@
       "url": "https://job-boards.greenhouse.io/gomotive/jobs/8858120002",
       "location": "Hybrid - Lahore; Remote - Islamabad",
       "level": "open",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "phd": false
     },
     {
@@ -605,7 +627,7 @@
       "url": "https://n26.com/en-eu/careers/positions/8203962?gh_jid=8203962",
       "location": "Barcelona ",
       "level": "open",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "phd": false
     },
     {
@@ -614,7 +636,7 @@
       "url": "https://www.riotgames.com/en/work-with-us/job/8356372?gh_jid=8356372",
       "location": "Los Angeles, USA",
       "level": "entry",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "phd": false
     },
     {
@@ -623,7 +645,7 @@
       "url": "https://job-boards.greenhouse.io/scopely/jobs/5212408008?gh_jid=5212408008",
       "location": "ES - Barcelona, Spain",
       "level": "open",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "phd": false
     },
     {
@@ -641,7 +663,7 @@
       "url": "https://job-boards.greenhouse.io/smartsheet/jobs/8399893",
       "location": "San Jose, CR",
       "level": "open",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "phd": false
     },
     {
@@ -650,7 +672,7 @@
       "url": "https://boards.greenhouse.io/spacex/jobs/8681172002?gh_jid=8681172002",
       "location": "Hawthorne, CA",
       "level": "open",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "phd": false
     },
     {
@@ -659,7 +681,7 @@
       "url": "https://boards.greenhouse.io/spacex/jobs/8657082002?gh_jid=8657082002",
       "location": "Hawthorne, CA",
       "level": "open",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "phd": false
     },
     {
@@ -668,7 +690,7 @@
       "url": "https://stripe.com/jobs/search?gh_jid=5416444",
       "location": "Canada",
       "level": "open",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "phd": false
     },
     {
@@ -677,7 +699,7 @@
       "url": "https://stripe.com/jobs/search?gh_jid=8194287",
       "location": "Toronto",
       "level": "entry",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "phd": false
     },
     {
@@ -686,7 +708,7 @@
       "url": "https://jobs.lever.co/veeva/39b95683-9c50-4721-aafe-68f3dad04f83",
       "location": "China - Dalian",
       "level": "open",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "phd": false
     },
     {
@@ -695,7 +717,7 @@
       "url": "https://jobs.lever.co/veeva/6b656fac-75cf-4768-ad43-9422124892d6",
       "location": "Taiwan - Taipei",
       "level": "open",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "phd": false
     },
     {
@@ -704,7 +726,7 @@
       "url": "https://jobs.lever.co/veeva/c36c9d3b-fa88-4f43-87f9-ec32d53fc5f9",
       "location": "Israel - Kiryat Ono",
       "level": "open",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "phd": false
     },
     {
@@ -713,7 +735,7 @@
       "url": "https://jobs.lever.co/veeva/28c47d34-3ad6-4485-85a9-686b4239b9ea",
       "location": "New York - New York City",
       "level": "open",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-30",
       "phd": false
     },
     {
@@ -726,5 +748,5 @@
       "phd": false
     }
   ],
-  "generated_at": "2026-11-23T21:31:48+00:00"
+  "generated_at": "2026-11-30T22:42:38+00:00"
 }
