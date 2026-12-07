@@ -11,60 +11,60 @@
     "model-evaluation"
   ],
   "demo": false,
-  "postings": 171,
-  "listings": 198,
-  "companies": 51,
-  "entry_postings": 9,
-  "entry_companies": 8,
+  "postings": 183,
+  "listings": 211,
+  "companies": 55,
+  "entry_postings": 11,
+  "entry_companies": 10,
   "top_company": "Anthropic",
-  "top_company_share": 18.1,
+  "top_company_share": 17.5,
   "last_seen_from": "2026-11-23",
-  "last_seen_to": "2026-11-30",
+  "last_seen_to": "2026-12-07",
   "skills": [
+    {
+      "id": "llm",
+      "name": "LLMs",
+      "category": "AI & ML",
+      "count": 119,
+      "pct": 65.0,
+      "company_pct": 85.5,
+      "tier": "most",
+      "companies": 47,
+      "entry_count": 3,
+      "entry_companies": 3
+    },
+    {
+      "id": "machine-learning",
+      "name": "Machine learning",
+      "category": "AI & ML",
+      "count": 139,
+      "pct": 76.0,
+      "company_pct": 80.0,
+      "tier": "most",
+      "companies": 44,
+      "entry_count": 7,
+      "entry_companies": 6
+    },
     {
       "id": "python",
       "name": "Python",
       "category": "Languages",
-      "count": 125,
-      "pct": 73.1,
-      "company_pct": 86.3,
+      "count": 131,
+      "pct": 71.6,
+      "company_pct": 80.0,
       "tier": "most",
       "companies": 44,
       "entry_count": 9,
       "entry_companies": 8
     },
     {
-      "id": "llm",
-      "name": "LLMs",
-      "category": "AI & ML",
-      "count": 116,
-      "pct": 67.8,
-      "company_pct": 86.3,
-      "tier": "most",
-      "companies": 44,
-      "entry_count": 2,
-      "entry_companies": 2
-    },
-    {
-      "id": "machine-learning",
-      "name": "Machine learning",
-      "category": "AI & ML",
-      "count": 130,
-      "pct": 76.0,
-      "company_pct": 80.4,
-      "tier": "most",
-      "companies": 41,
-      "entry_count": 6,
-      "entry_companies": 5
-    },
-    {
       "id": "agents",
       "name": "AI agents",
       "category": "AI & ML",
       "count": 66,
-      "pct": 38.6,
-      "company_pct": 62.7,
-      "tier": "most",
+      "pct": 36.1,
+      "company_pct": 58.2,
+      "tier": "many",
       "companies": 32,
       "entry_count": 2,
       "entry_companies": 2
@@ -73,23 +73,11 @@
       "id": "cross-functional",
       "name": "Working with non-engineers",
       "category": "Working with people",
-      "count": 47,
-      "pct": 27.5,
-      "company_pct": 58.8,
+      "count": 50,
+      "pct": 27.3,
+      "company_pct": 58.2,
       "tier": "many",
-      "companies": 30,
-      "entry_count": 3,
-      "entry_companies": 3
-    },
-    {
-      "id": "communication",
-      "name": "Written & verbal communication",
-      "category": "Working with people",
-      "count": 59,
-      "pct": 34.5,
-      "company_pct": 51.0,
-      "tier": "many",
-      "companies": 26,
+      "companies": 32,
       "entry_count": 4,
       "entry_companies": 4
     },
@@ -97,95 +85,95 @@
       "id": "pytorch",
       "name": "PyTorch",
       "category": "AI & ML",
-      "count": 59,
-      "pct": 34.5,
-      "company_pct": 49.0,
+      "count": 64,
+      "pct": 35.0,
+      "company_pct": 49.1,
       "tier": "many",
-      "companies": 25,
-      "entry_count": 3,
-      "entry_companies": 3
+      "companies": 27,
+      "entry_count": 4,
+      "entry_companies": 4
     },
     {
-      "id": "model-evaluation",
-      "name": "Model evaluation",
-      "category": "AI & ML",
-      "count": 51,
-      "pct": 29.8,
-      "company_pct": 47.1,
+      "id": "communication",
+      "name": "Written & verbal communication",
+      "category": "Working with people",
+      "count": 62,
+      "pct": 33.9,
+      "company_pct": 49.1,
       "tier": "many",
-      "companies": 24,
-      "entry_count": 0,
-      "entry_companies": 0
-    },
-    {
-      "id": "mlops",
-      "name": "Model deployment (MLOps)",
-      "category": "AI & ML",
-      "count": 40,
-      "pct": 23.4,
-      "company_pct": 45.1,
-      "tier": "many",
-      "companies": 23,
-      "entry_count": 2,
-      "entry_companies": 1
+      "companies": 27,
+      "entry_count": 6,
+      "entry_companies": 6
     },
     {
       "id": "observability",
       "name": "Observability & monitoring",
       "category": "Tools",
-      "count": 37,
-      "pct": 21.6,
-      "company_pct": 45.1,
+      "count": 40,
+      "pct": 21.9,
+      "company_pct": 47.3,
       "tier": "many",
-      "companies": 23,
+      "companies": 26,
+      "entry_count": 2,
+      "entry_companies": 2
+    },
+    {
+      "id": "model-evaluation",
+      "name": "Model evaluation",
+      "category": "AI & ML",
+      "count": 53,
+      "pct": 29.0,
+      "company_pct": 45.5,
+      "tier": "many",
+      "companies": 25,
       "entry_count": 1,
       "entry_companies": 1
+    },
+    {
+      "id": "mlops",
+      "name": "Model deployment (MLOps)",
+      "category": "AI & ML",
+      "count": 43,
+      "pct": 23.5,
+      "company_pct": 45.5,
+      "tier": "many",
+      "companies": 25,
+      "entry_count": 3,
+      "entry_companies": 2
     },
     {
       "id": "rag",
       "name": "RAG & vector search",
       "category": "AI & ML",
-      "count": 28,
-      "pct": 16.4,
-      "company_pct": 41.2,
+      "count": 31,
+      "pct": 16.9,
+      "company_pct": 41.8,
       "tier": "many",
-      "companies": 21,
-      "entry_count": 4,
-      "entry_companies": 3
-    },
-    {
-      "id": "deep-learning",
-      "name": "Deep learning",
-      "category": "AI & ML",
-      "count": 47,
-      "pct": 27.5,
-      "company_pct": 39.2,
-      "tier": "many",
-      "companies": 20,
-      "entry_count": 3,
-      "entry_companies": 3
+      "companies": 23,
+      "entry_count": 5,
+      "entry_companies": 4
     },
     {
       "id": "fine-tuning",
       "name": "Fine-tuning",
       "category": "AI & ML",
-      "count": 35,
-      "pct": 20.5,
-      "company_pct": 39.2,
+      "count": 37,
+      "pct": 20.2,
+      "company_pct": 40.0,
       "tier": "many",
-      "companies": 20,
+      "companies": 22,
       "entry_count": 0,
       "entry_companies": 0
     },
     {
-      "id": "aws",
-      "name": "AWS",
-      "category": "Cloud",
-      "count": 25,
-      "pct": 14.6,
-      "company_pct": 35.3,
+      "id": "deep-learning",
+      "name": "Deep learning",
+      "category": "AI & ML",
+      "count": 51,
+      "pct": 27.9,
+      "company_pct": 38.2,
       "tier": "many",
-      "companies": 18,
+      "companies": 21,
       "entry_count": 3,
       "entry_companies": 3
     },
@@ -193,119 +181,119 @@
       "id": "distributed-systems",
       "name": "Distributed systems",
       "category": "CS fundamentals",
-      "count": 34,
-      "pct": 19.9,
-      "company_pct": 33.3,
+      "count": 36,
+      "pct": 19.7,
+      "company_pct": 34.5,
       "tier": "many",
-      "companies": 17,
+      "companies": 19,
       "entry_count": 3,
       "entry_companies": 2
+    },
+    {
+      "id": "aws",
+      "name": "AWS",
+      "category": "Cloud",
+      "count": 26,
+      "pct": 14.2,
+      "company_pct": 34.5,
+      "tier": "many",
+      "companies": 19,
+      "entry_count": 4,
+      "entry_companies": 4
+    },
+    {
+      "id": "go",
+      "name": "Go",
+      "category": "Languages",
+      "count": 25,
+      "pct": 13.7,
+      "company_pct": 34.5,
+      "tier": "many",
+      "companies": 19,
+      "entry_count": 3,
+      "entry_companies": 3
     },
     {
       "id": "data-pipelines",
       "name": "Data pipelines (ETL)",
       "category": "Data engineering",
       "count": 29,
-      "pct": 17.0,
-      "company_pct": 33.3,
+      "pct": 15.8,
+      "company_pct": 30.9,
       "tier": "many",
       "companies": 17,
       "entry_count": 0,
       "entry_companies": 0
     },
     {
-      "id": "go",
-      "name": "Go",
+      "id": "sql",
+      "name": "SQL & relational databases",
       "category": "Languages",
-      "count": 23,
-      "pct": 13.5,
-      "company_pct": 33.3,
+      "count": 29,
+      "pct": 15.8,
+      "company_pct": 30.9,
       "tier": "many",
       "companies": 17,
-      "entry_count": 3,
-      "entry_companies": 3
+      "entry_count": 2,
+      "entry_companies": 2
     },
     {
       "id": "reinforcement-learning",
       "name": "Reinforcement learning",
       "category": "AI & ML",
-      "count": 45,
-      "pct": 26.3,
-      "company_pct": 31.4,
-      "tier": "many",
+      "count": 48,
+      "pct": 26.2,
+      "company_pct": 29.1,
+      "tier": "some",
       "companies": 16,
       "entry_count": 1,
       "entry_companies": 1
     },
     {
+      "id": "tensorflow",
+      "name": "TensorFlow / JAX",
+      "category": "AI & ML",
+      "count": 41,
+      "pct": 22.4,
+      "company_pct": 29.1,
+      "tier": "some",
+      "companies": 16,
+      "entry_count": 3,
+      "entry_companies": 3
+    },
+    {
+      "id": "kubernetes",
+      "name": "Kubernetes",
+      "category": "Tools",
+      "count": 34,
+      "pct": 18.6,
+      "company_pct": 29.1,
+      "tier": "some",
+      "companies": 16,
+      "entry_count": 2,
+      "entry_companies": 2
+    },
+    {
       "id": "cpp",
       "name": "C++",
       "category": "Languages",
-      "count": 49,
-      "pct": 28.7,
-      "company_pct": 29.4,
+      "count": 54,
+      "pct": 29.5,
+      "company_pct": 27.3,
       "tier": "some",
       "companies": 15,
       "entry_count": 4,
       "entry_companies": 3
     },
     {
-      "id": "tensorflow",
-      "name": "TensorFlow / JAX",
-      "category": "AI & ML",
-      "count": 37,
-      "pct": 21.6,
-      "company_pct": 29.4,
-      "tier": "some",
-      "companies": 15,
-      "entry_count": 3,
-      "entry_companies": 3
-    },
-    {
-      "id": "sql",
-      "name": "SQL & relational databases",
-      "category": "Languages",
-      "count": 26,
-      "pct": 15.2,
-      "company_pct": 29.4,
-      "tier": "some",
-      "companies": 15,
-      "entry_count": 1,
-      "entry_companies": 1
-    },
-    {
       "id": "typescript",
       "name": "TypeScript",
       "category": "Languages",
       "count": 23,
-      "pct": 13.5,
-      "company_pct": 29.4,
+      "pct": 12.6,
+      "company_pct": 27.3,
       "tier": "some",
       "companies": 15,
-      "entry_count": 1,
-      "entry_companies": 1
-    },
-    {
-      "id": "kubernetes",
-      "name": "Kubernetes",
-      "category": "Tools",
-      "count": 31,
-      "pct": 18.1,
-      "company_pct": 25.5,
-      "tier": "some",
-      "companies": 13,
-      "entry_count": 1,
-      "entry_companies": 1
-    },
-    {
-      "id": "statistics",
-      "name": "Statistics",
-      "category": "Analysis",
-      "count": 23,
-      "pct": 13.5,
-      "company_pct": 23.5,
-      "tier": "some",
-      "companies": 12,
       "entry_count": 1,
       "entry_companies": 1
     },
@@ -313,59 +301,59 @@
       "id": "spark",
       "name": "Spark",
       "category": "Data engineering",
-      "count": 20,
-      "pct": 11.7,
-      "company_pct": 23.5,
+      "count": 23,
+      "pct": 12.6,
+      "company_pct": 25.5,
       "tier": "some",
-      "companies": 12,
-      "entry_count": 2,
-      "entry_companies": 2
+      "companies": 14,
+      "entry_count": 3,
+      "entry_companies": 3
     },
     {
       "id": "ci-cd",
       "name": "CI/CD",
       "category": "Tools",
-      "count": 19,
-      "pct": 11.1,
-      "company_pct": 23.5,
+      "count": 22,
+      "pct": 12.0,
+      "company_pct": 25.5,
       "tier": "some",
-      "companies": 12,
-      "entry_count": 3,
+      "companies": 14,
+      "entry_count": 4,
+      "entry_companies": 3
+    },
+    {
+      "id": "statistics",
+      "name": "Statistics",
+      "category": "Analysis",
+      "count": 25,
+      "pct": 13.7,
+      "company_pct": 23.6,
+      "tier": "some",
+      "companies": 13,
+      "entry_count": 2,
+      "entry_companies": 2
+    },
+    {
+      "id": "docker",
+      "name": "Docker",
+      "category": "Tools",
+      "count": 20,
+      "pct": 10.9,
+      "company_pct": 23.6,
+      "tier": "some",
+      "companies": 13,
+      "entry_count": 2,
       "entry_companies": 2
     },
     {
       "id": "prompt-engineering",
       "name": "Prompt engineering",
       "category": "AI & ML",
-      "count": 17,
-      "pct": 9.9,
-      "company_pct": 23.5,
-      "tier": "some",
-      "companies": 12,
-      "entry_count": 0,
-      "entry_companies": 0
-    },
-    {
-      "id": "java",
-      "name": "Java",
-      "category": "Languages",
-      "count": 15,
-      "pct": 8.8,
-      "company_pct": 23.5,
-      "tier": "some",
-      "companies": 12,
-      "entry_count": 1,
-      "entry_companies": 1
-    },
-    {
-      "id": "docker",
-      "name": "Docker",
-      "category": "Tools",
       "count": 18,
-      "pct": 10.5,
-      "company_pct": 21.6,
+      "pct": 9.8,
+      "company_pct": 23.6,
       "tier": "some",
-      "companies": 11,
+      "companies": 13,
       "entry_count": 1,
       "entry_companies": 1
     },
@@ -373,71 +361,107 @@
       "id": "ab-testing",
       "name": "A/B testing",
       "category": "Analysis",
-      "count": 14,
+      "count": 16,
+      "pct": 8.7,
+      "company_pct": 21.8,
+      "tier": "some",
+      "companies": 12,
+      "entry_count": 3,
+      "entry_companies": 3
+    },
+    {
+      "id": "java",
+      "name": "Java",
+      "category": "Languages",
+      "count": 15,
       "pct": 8.2,
-      "company_pct": 21.6,
+      "company_pct": 21.8,
+      "tier": "some",
+      "companies": 12,
+      "entry_count": 1,
+      "entry_companies": 1
+    },
+    {
+      "id": "git",
+      "name": "Git",
+      "category": "Tools",
+      "count": 19,
+      "pct": 10.4,
+      "company_pct": 20.0,
+      "tier": "some",
+      "companies": 11,
+      "entry_count": 3,
+      "entry_companies": 3
+    },
+    {
+      "id": "nlp",
+      "name": "NLP",
+      "category": "AI & ML",
+      "count": 19,
+      "pct": 10.4,
+      "company_pct": 20.0,
       "tier": "some",
       "companies": 11,
       "entry_count": 2,
       "entry_companies": 2
     },
     {
-      "id": "git",
-      "name": "Git",
-      "category": "Tools",
-      "count": 17,
-      "pct": 9.9,
-      "company_pct": 19.6,
+      "id": "data-warehouse",
+      "name": "Data warehouses",
+      "category": "Data engineering",
+      "count": 13,
+      "pct": 7.1,
+      "company_pct": 20.0,
       "tier": "some",
-      "companies": 10,
+      "companies": 11,
+      "entry_count": 3,
+      "entry_companies": 3
+    },
+    {
+      "id": "rest-apis",
+      "name": "APIs (REST)",
+      "category": "Web",
+      "count": 12,
+      "pct": 6.6,
+      "company_pct": 20.0,
+      "tier": "some",
+      "companies": 11,
       "entry_count": 2,
       "entry_companies": 2
+    },
+    {
+      "id": "computer-vision",
+      "name": "Computer vision",
+      "category": "AI & ML",
+      "count": 19,
+      "pct": 10.4,
+      "company_pct": 18.2,
+      "tier": "some",
+      "companies": 10,
+      "entry_count": 1,
+      "entry_companies": 1
+    },
+    {
+      "id": "rust",
+      "name": "Rust",
+      "category": "Languages",
+      "count": 18,
+      "pct": 9.8,
+      "company_pct": 18.2,
+      "tier": "some",
+      "companies": 10,
+      "entry_count": 1,
+      "entry_companies": 1
     },
     {
       "id": "gcp",
       "name": "Google Cloud",
       "category": "Cloud",
       "count": 16,
-      "pct": 9.4,
-      "company_pct": 19.6,
+      "pct": 8.7,
+      "company_pct": 18.2,
       "tier": "some",
       "companies": 10,
-      "entry_count": 1,
-      "entry_companies": 1
-    },
-    {
-      "id": "rest-apis",
-      "name": "APIs (REST)",
-      "category": "Web",
-      "count": 11,
-      "pct": 6.4,
-      "company_pct": 19.6,
-      "tier": "some",
-      "companies": 10,
-      "entry_count": 1,
-      "entry_companies": 1
-    },
-    {
-      "id": "computer-vision",
-      "name": "Computer vision",
-      "category": "AI & ML",
-      "count": 18,
-      "pct": 10.5,
-      "company_pct": 17.6,
-      "tier": "some",
-      "companies": 9,
-      "entry_count": 1,
-      "entry_companies": 1
-    },
-    {
-      "id": "nlp",
-      "name": "NLP",
-      "category": "AI & ML",
-      "count": 17,
-      "pct": 9.9,
-      "company_pct": 17.6,
-      "tier": "some",
-      "companies": 9,
       "entry_count": 1,
       "entry_companies": 1
     },
@@ -445,9 +469,9 @@
       "id": "gpu-cuda",
       "name": "GPU programming (CUDA)",
       "category": "AI & ML",
-      "count": 12,
-      "pct": 7.0,
-      "company_pct": 17.6,
+      "count": 13,
+      "pct": 7.1,
+      "company_pct": 16.4,
       "tier": "some",
       "companies": 9,
       "entry_count": 1,
@@ -458,8 +482,8 @@
       "name": "JavaScript",
       "category": "Languages",
       "count": 12,
-      "pct": 7.0,
-      "company_pct": 17.6,
+      "pct": 6.6,
+      "company_pct": 16.4,
       "tier": "some",
       "companies": 9,
       "entry_count": 1,
@@ -470,34 +494,10 @@
       "name": "React",
       "category": "Web",
       "count": 12,
-      "pct": 7.0,
-      "company_pct": 17.6,
+      "pct": 6.6,
+      "company_pct": 16.4,
       "tier": "some",
       "companies": 9,
-      "entry_count": 1,
-      "entry_companies": 1
-    },
-    {
-      "id": "data-warehouse",
-      "name": "Data warehouses",
-      "category": "Data engineering",
-      "count": 11,
-      "pct": 6.4,
-      "company_pct": 17.6,
-      "tier": "some",
-      "companies": 9,
-      "entry_count": 2,
-      "entry_companies": 2
-    },
-    {
-      "id": "rust",
-      "name": "Rust",
-      "category": "Languages",
-      "count": 15,
-      "pct": 8.8,
-      "company_pct": 15.7,
-      "tier": "some",
-      "companies": 8,
       "entry_count": 1,
       "entry_companies": 1
     },
@@ -505,9 +505,9 @@
       "id": "data-structures-algorithms",
       "name": "Data structures & algorithms",
       "category": "CS fundamentals",
-      "count": 10,
-      "pct": 5.8,
-      "company_pct": 15.7,
+      "count": 11,
+      "pct": 6.0,
+      "company_pct": 14.5,
       "tier": "some",
       "companies": 8,
       "entry_count": 3,
@@ -518,8 +518,8 @@
       "name": "System design",
       "category": "CS fundamentals",
       "count": 9,
-      "pct": 5.3,
-      "company_pct": 15.7,
+      "pct": 4.9,
+      "company_pct": 14.5,
       "tier": "some",
       "companies": 8,
       "entry_count": 0,
@@ -529,9 +529,33 @@
       "id": "terraform",
       "name": "Terraform",
       "category": "Tools",
-      "count": 8,
-      "pct": 4.7,
-      "company_pct": 13.7,
+      "count": 9,
+      "pct": 4.9,
+      "company_pct": 14.5,
+      "tier": "some",
+      "companies": 8,
+      "entry_count": 1,
+      "entry_companies": 1
+    },
+    {
+      "id": "scikit-learn",
+      "name": "scikit-learn",
+      "category": "AI & ML",
+      "count": 9,
+      "pct": 4.9,
+      "company_pct": 12.7,
+      "tier": "some",
+      "companies": 7,
+      "entry_count": 2,
+      "entry_companies": 2
+    },
+    {
+      "id": "testing",
+      "name": "Testing",
+      "category": "CS fundamentals",
+      "count": 9,
+      "pct": 4.9,
+      "company_pct": 12.7,
       "tier": "some",
       "companies": 7,
       "entry_count": 1,
@@ -542,32 +566,32 @@
       "name": "Dashboards & reporting",
       "category": "Analysis",
       "count": 7,
-      "pct": 4.1,
-      "company_pct": 13.7,
+      "pct": 3.8,
+      "company_pct": 12.7,
       "tier": "some",
       "companies": 7,
       "entry_count": 0,
       "entry_companies": 0
     },
     {
-      "id": "oop",
-      "name": "Object-oriented design",
-      "category": "CS fundamentals",
-      "count": 8,
-      "pct": 4.7,
-      "company_pct": 11.8,
+      "id": "linux",
+      "name": "Linux & command line",
+      "category": "Tools",
+      "count": 12,
+      "pct": 6.6,
+      "company_pct": 10.9,
       "tier": "some",
       "companies": 6,
       "entry_count": 1,
       "entry_companies": 1
     },
     {
-      "id": "scikit-learn",
-      "name": "scikit-learn",
-      "category": "AI & ML",
+      "id": "oop",
+      "name": "Object-oriented design",
+      "category": "CS fundamentals",
       "count": 8,
-      "pct": 4.7,
-      "company_pct": 11.8,
+      "pct": 4.4,
+      "company_pct": 10.9,
       "tier": "some",
       "companies": 6,
       "entry_count": 1,
@@ -578,44 +602,20 @@
       "name": "pandas / NumPy",
       "category": "Analysis",
       "count": 7,
-      "pct": 4.1,
-      "company_pct": 11.8,
+      "pct": 3.8,
+      "company_pct": 10.9,
       "tier": "some",
       "companies": 6,
       "entry_count": 0,
       "entry_companies": 0
-    },
-    {
-      "id": "testing",
-      "name": "Testing",
-      "category": "CS fundamentals",
-      "count": 7,
-      "pct": 4.1,
-      "company_pct": 11.8,
-      "tier": "some",
-      "companies": 6,
-      "entry_count": 0,
-      "entry_companies": 0
-    },
-    {
-      "id": "linux",
-      "name": "Linux & command line",
-      "category": "Tools",
-      "count": 11,
-      "pct": 6.4,
-      "company_pct": 9.8,
-      "tier": "rare",
-      "companies": 5,
-      "entry_count": 1,
-      "entry_companies": 1
     },
     {
       "id": "azure",
       "name": "Azure",
       "category": "Cloud",
       "count": 8,
-      "pct": 4.7,
-      "company_pct": 9.8,
+      "pct": 4.4,
+      "company_pct": 9.1,
       "tier": "rare",
       "companies": 5,
       "entry_count": 0,
@@ -626,20 +626,44 @@
       "name": "Concurrency",
       "category": "CS fundamentals",
       "count": 7,
-      "pct": 4.1,
-      "company_pct": 9.8,
+      "pct": 3.8,
+      "company_pct": 9.1,
       "tier": "rare",
       "companies": 5,
       "entry_count": 2,
       "entry_companies": 1
     },
     {
+      "id": "ruby",
+      "name": "Ruby",
+      "category": "Languages",
+      "count": 6,
+      "pct": 3.3,
+      "company_pct": 9.1,
+      "tier": "rare",
+      "companies": 5,
+      "entry_count": 0,
+      "entry_companies": 0
+    },
+    {
       "id": "operating-systems",
       "name": "Operating systems",
       "category": "CS fundamentals",
       "count": 6,
-      "pct": 3.5,
-      "company_pct": 7.8,
+      "pct": 3.3,
+      "company_pct": 7.3,
+      "tier": "rare",
+      "companies": 4,
+      "entry_count": 0,
+      "entry_companies": 0
+    },
+    {
+      "id": "scala",
+      "name": "Scala",
+      "category": "Languages",
+      "count": 6,
+      "pct": 3.3,
+      "company_pct": 7.3,
       "tier": "rare",
       "companies": 4,
       "entry_count": 0,
@@ -650,34 +674,34 @@
       "name": "Data modeling",
       "category": "Data engineering",
       "count": 5,
-      "pct": 2.9,
-      "company_pct": 7.8,
+      "pct": 2.7,
+      "company_pct": 7.3,
       "tier": "rare",
       "companies": 4,
       "entry_count": 0,
       "entry_companies": 0
     },
     {
-      "id": "ruby",
-      "name": "Ruby",
-      "category": "Languages",
-      "count": 5,
-      "pct": 2.9,
-      "company_pct": 7.8,
+      "id": "microservices",
+      "name": "Microservices",
+      "category": "Web",
+      "count": 4,
+      "pct": 2.2,
+      "company_pct": 7.3,
       "tier": "rare",
       "companies": 4,
       "entry_count": 0,
       "entry_companies": 0
     },
     {
-      "id": "scala",
-      "name": "Scala",
-      "category": "Languages",
-      "count": 5,
-      "pct": 2.9,
-      "company_pct": 5.9,
+      "id": "nosql",
+      "name": "NoSQL databases",
+      "category": "Data engineering",
+      "count": 4,
+      "pct": 2.2,
+      "company_pct": 7.3,
       "tier": "rare",
-      "companies": 3,
+      "companies": 4,
       "entry_count": 0,
       "entry_companies": 0
     },
@@ -686,8 +710,8 @@
       "name": "Airflow",
       "category": "Data engineering",
       "count": 3,
-      "pct": 1.8,
-      "company_pct": 5.9,
+      "pct": 1.6,
+      "company_pct": 5.5,
       "tier": "rare",
       "companies": 3,
       "entry_count": 0,
@@ -698,20 +722,8 @@
       "name": "Kafka",
       "category": "Data engineering",
       "count": 3,
-      "pct": 1.8,
-      "company_pct": 5.9,
-      "tier": "rare",
-      "companies": 3,
-      "entry_count": 0,
-      "entry_companies": 0
-    },
-    {
-      "id": "microservices",
-      "name": "Microservices",
-      "category": "Web",
-      "count": 3,
-      "pct": 1.8,
-      "company_pct": 5.9,
+      "pct": 1.6,
+      "company_pct": 5.5,
       "tier": "rare",
       "companies": 3,
       "entry_count": 0,
@@ -722,20 +734,8 @@
       "name": "Node.js",
       "category": "Web",
       "count": 3,
-      "pct": 1.8,
-      "company_pct": 5.9,
-      "tier": "rare",
-      "companies": 3,
-      "entry_count": 0,
-      "entry_companies": 0
-    },
-    {
-      "id": "nosql",
-      "name": "NoSQL databases",
-      "category": "Data engineering",
-      "count": 3,
-      "pct": 1.8,
-      "company_pct": 5.9,
+      "pct": 1.6,
+      "company_pct": 5.5,
       "tier": "rare",
       "companies": 3,
       "entry_count": 0,
@@ -746,8 +746,8 @@
       "name": "Python web frameworks",
       "category": "Web",
       "count": 3,
-      "pct": 1.8,
-      "company_pct": 5.9,
+      "pct": 1.6,
+      "company_pct": 5.5,
       "tier": "rare",
       "companies": 3,
       "entry_count": 1,
@@ -758,8 +758,8 @@
       "name": "Agile & Scrum",
       "category": "Working with people",
       "count": 3,
-      "pct": 1.8,
-      "company_pct": 3.9,
+      "pct": 1.6,
+      "company_pct": 3.6,
       "tier": "rare",
       "companies": 2,
       "entry_count": 1,
@@ -770,8 +770,8 @@
       "name": "Angular / Vue",
       "category": "Web",
       "count": 3,
-      "pct": 1.8,
-      "company_pct": 3.9,
+      "pct": 1.6,
+      "company_pct": 3.6,
       "tier": "rare",
       "companies": 2,
       "entry_count": 0,
@@ -782,8 +782,8 @@
       "name": "Computer networking",
       "category": "CS fundamentals",
       "count": 3,
-      "pct": 1.8,
-      "company_pct": 3.9,
+      "pct": 1.6,
+      "company_pct": 3.6,
       "tier": "rare",
       "companies": 2,
       "entry_count": 0,
@@ -794,8 +794,8 @@
       "name": "C",
       "category": "Languages",
       "count": 2,
-      "pct": 1.2,
-      "company_pct": 3.9,
+      "pct": 1.1,
+      "company_pct": 3.6,
       "tier": "rare",
       "companies": 2,
       "entry_count": 0,
@@ -806,8 +806,8 @@
       "name": "GraphQL",
       "category": "Web",
       "count": 2,
-      "pct": 1.2,
-      "company_pct": 3.9,
+      "pct": 1.1,
+      "company_pct": 3.6,
       "tier": "rare",
       "companies": 2,
       "entry_count": 0,
@@ -818,8 +818,8 @@
       "name": "C#",
       "category": "Languages",
       "count": 2,
-      "pct": 1.2,
-      "company_pct": 2.0,
+      "pct": 1.1,
+      "company_pct": 1.8,
       "tier": "rare",
       "companies": 1,
       "entry_count": 0,
@@ -830,8 +830,8 @@
       "name": "Data visualization",
       "category": "Analysis",
       "count": 1,
-      "pct": 0.6,
-      "company_pct": 2.0,
+      "pct": 0.5,
+      "company_pct": 1.8,
       "tier": "rare",
       "companies": 1,
       "entry_count": 0,
@@ -842,8 +842,20 @@
       "name": "dbt",
       "category": "Data engineering",
       "count": 1,
-      "pct": 0.6,
-      "company_pct": 2.0,
+      "pct": 0.5,
+      "company_pct": 1.8,
+      "tier": "rare",
+      "companies": 1,
+      "entry_count": 0,
+      "entry_companies": 0
+    },
+    {
+      "id": "elasticsearch-search",
+      "name": "Elasticsearch / OpenSearch",
+      "category": "Data engineering",
+      "count": 1,
+      "pct": 0.5,
+      "company_pct": 1.8,
       "tier": "rare",
       "companies": 1,
       "entry_count": 0,
@@ -854,8 +866,8 @@
       "name": "gRPC & Protocol Buffers",
       "category": "Web",
       "count": 1,
-      "pct": 0.6,
-      "company_pct": 2.0,
+      "pct": 0.5,
+      "company_pct": 1.8,
       "tier": "rare",
       "companies": 1,
       "entry_count": 0,
@@ -866,8 +878,8 @@
       "name": "HTML & CSS",
       "category": "Web",
       "count": 1,
-      "pct": 0.6,
-      "company_pct": 2.0,
+      "pct": 0.5,
+      "company_pct": 1.8,
       "tier": "rare",
       "companies": 1,
       "entry_count": 0,
@@ -878,8 +890,8 @@
       "name": "Jupyter notebooks",
       "category": "Tools",
       "count": 1,
-      "pct": 0.6,
-      "company_pct": 2.0,
+      "pct": 0.5,
+      "company_pct": 1.8,
       "tier": "rare",
       "companies": 1,
       "entry_count": 0,
@@ -890,8 +902,8 @@
       "name": "Kotlin",
       "category": "Languages",
       "count": 1,
-      "pct": 0.6,
-      "company_pct": 2.0,
+      "pct": 0.5,
+      "company_pct": 1.8,
       "tier": "rare",
       "companies": 1,
       "entry_count": 0,
@@ -902,8 +914,8 @@
       "name": "Next.js",
       "category": "Web",
       "count": 1,
-      "pct": 0.6,
-      "company_pct": 2.0,
+      "pct": 0.5,
+      "company_pct": 1.8,
       "tier": "rare",
       "companies": 1,
       "entry_count": 0,
@@ -914,8 +926,8 @@
       "name": "R",
       "category": "Languages",
       "count": 1,
-      "pct": 0.6,
-      "company_pct": 2.0,
+      "pct": 0.5,
+      "company_pct": 1.8,
       "tier": "rare",
       "companies": 1,
       "entry_count": 0,
@@ -925,11 +937,11 @@
   "company_counts": [
     [
       "Anthropic",
-      31
+      32
     ],
     [
       "Waymo",
-      15
+      17
     ],
     [
       "Nuro",
@@ -941,7 +953,11 @@
     ],
     [
       "Anduril Industries",
-      7
+      8
+    ],
+    [
+      "Zoox",
+      8
     ],
     [
       "SpaceX",
@@ -957,10 +973,6 @@
     ],
     [
       "Pinterest",
-      6
-    ],
-    [
-      "Zoox",
       6
     ],
     [
@@ -988,11 +1000,19 @@
       3
     ],
     [
+      "Affirm",
+      2
+    ],
+    [
       "Brex",
       2
     ],
     [
       "Datadog",
+      2
+    ],
+    [
+      "Deliveroo",
       2
     ],
     [
@@ -1032,10 +1052,6 @@
       1
     ],
     [
-      "Affirm",
-      1
-    ],
-    [
       "Airbnb",
       1
     ],
@@ -1048,11 +1064,11 @@
       1
     ],
     [
-      "Cresta",
+      "Cloudflare",
       1
     ],
     [
-      "Deliveroo",
+      "Cresta",
       1
     ],
     [
@@ -1073,6 +1089,10 @@
     ],
     [
       "GitLab",
+      1
+    ],
+    [
+      "GoFundMe",
       1
     ],
     [
@@ -1104,6 +1124,10 @@
       1
     ],
     [
+      "Reddit",
+      1
+    ],
+    [
       "Roblox",
       1
     ],
@@ -1117,6 +1141,10 @@
     ],
     [
       "Tripadvisor",
+      1
+    ],
+    [
+      "trivago",
       1
     ],
     [
@@ -1144,7 +1172,16 @@
       "url": "https://job-boards.greenhouse.io/affirm/jobs/8033261003",
       "location": "Remote Canada",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
+      "phd": false
+    },
+    {
+      "company": "Affirm",
+      "title": "Software Engineer Intern - Machine Learning (Summer 2027), Early Career",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8008645003",
+      "location": "San Francisco, California, United States",
+      "level": "entry",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1153,7 +1190,7 @@
       "url": "https://careers.airbnb.com/positions/7716341?gh_jid=7716341",
       "location": "China",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1162,7 +1199,7 @@
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5274037007?gh_jid=5274037007",
       "location": "Santa Ana, California, United States",
       "level": "entry",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1180,7 +1217,16 @@
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5136146007?gh_jid=5136146007",
       "location": "Costa Mesa, California, United States",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
+      "phd": false
+    },
+    {
+      "company": "Anduril Industries",
+      "title": "Machine Learning Research Scientist, Battlespace Awareness",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5318858007?gh_jid=5318858007",
+      "location": "Waltham, Massachusetts, United States",
+      "level": "open",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1198,7 +1244,7 @@
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5195642007?gh_jid=5195642007",
       "location": "Costa Mesa, California, United States",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1207,7 +1253,7 @@
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5293883007?gh_jid=5293883007",
       "location": "Costa Mesa, California, United States",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1225,7 +1271,7 @@
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/4610158008",
       "location": "London, UK",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1234,7 +1280,7 @@
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5445760008",
       "location": "London, UK",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1243,7 +1289,7 @@
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5440821008",
       "location": "London, UK",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1252,7 +1298,7 @@
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5437172008",
       "location": "San Francisco, CA | New York City, NY",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1261,7 +1307,7 @@
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5483945008",
       "location": "San Francisco, CA",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1270,7 +1316,7 @@
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5057647008",
       "location": "San Francisco, CA | New York City, NY",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1279,7 +1325,7 @@
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5445410008",
       "location": "Washington, DC",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1288,7 +1334,7 @@
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5432575008",
       "location": "London, UK",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1297,7 +1343,7 @@
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5454650008",
       "location": "San Francisco, CA | New York City, NY",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1306,7 +1352,7 @@
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5454673008",
       "location": "San Francisco, CA",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1315,7 +1361,7 @@
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5390811008",
       "location": "San Francisco, CA | New York City, NY",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1324,7 +1370,7 @@
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5364804008",
       "location": "San Francisco, CA | New York City, NY",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1333,7 +1379,7 @@
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/4949336008",
       "location": "San Francisco, CA | New York City, NY",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1342,7 +1388,7 @@
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5438030008",
       "location": "San Francisco, CA | New York City, NY | Seattle, WA",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1351,7 +1397,7 @@
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5438044008",
       "location": "San Francisco, CA | New York City, NY | Seattle, WA",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1360,7 +1406,7 @@
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/4631822008",
       "location": "San Francisco, CA",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1369,7 +1415,7 @@
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5468947008",
       "location": "Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1378,7 +1424,7 @@
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5477416008",
       "location": "London, UK",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1387,7 +1433,7 @@
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5459098008",
       "location": "San Francisco, CA",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1396,7 +1442,7 @@
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5254364008",
       "location": "San Francisco, CA | New York City, NY",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1405,7 +1451,7 @@
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5459191008",
       "location": "San Francisco, CA | New York City, NY",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1414,7 +1460,7 @@
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5412334008",
       "location": "Zürich, CH",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1423,7 +1469,7 @@
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/4980430008",
       "location": "San Francisco, CA",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1432,7 +1478,7 @@
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/4613568008",
       "location": "San Francisco, CA | New York City, NY",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1441,7 +1487,7 @@
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5198074008",
       "location": "London, UK",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1450,7 +1496,7 @@
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5198255008",
       "location": "San Francisco, CA | Seattle, WA",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1459,7 +1505,7 @@
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5119713008",
       "location": "London, UK",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1468,7 +1514,7 @@
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/4938432008",
       "location": "San Francisco, CA",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1477,7 +1523,7 @@
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/4613592008",
       "location": "San Francisco, CA | New York City, NY | Seattle, WA",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1486,7 +1532,16 @@
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/4952051008",
       "location": "San Francisco, CA | New York City, NY | Seattle, WA",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
+      "phd": false
+    },
+    {
+      "company": "Anthropic",
+      "title": "Research Engineer, RL Scaling Science",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5264619008",
+      "location": "London, UK",
+      "level": "open",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1495,7 +1550,7 @@
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/4980427008",
       "location": "San Francisco, CA",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1504,7 +1559,7 @@
       "url": "https://www.asana.com/jobs/apply/7962306?gh_jid=7962306",
       "location": "Vancouver, BC",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1513,7 +1568,7 @@
       "url": "https://www.brex.com/careers/8606885002?gh_jid=8606885002",
       "location": "Seattle, Washington, United States",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1522,7 +1577,7 @@
       "url": "https://www.brex.com/careers/8606845002?gh_jid=8606845002",
       "location": "San Francisco, California, United States",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1531,7 +1586,7 @@
       "url": "https://job-boards.greenhouse.io/celonis/jobs/7885808003?gh_jid=7885808003",
       "location": "Bangalore, India",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1540,7 +1595,7 @@
       "url": "https://boards.greenhouse.io/chime/jobs/8569366002?gh_jid=8569366002",
       "location": "Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1562,6 +1617,15 @@
       "phd": false
     },
     {
+      "company": "Cloudflare",
+      "title": "Community Engineer, AI & Developer Experience",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8406907?gh_jid=8406907",
+      "location": "Hybrid",
+      "level": "open",
+      "last_seen": "2026-12-07",
+      "phd": false
+    },
+    {
       "company": "Coinbase",
       "title": "Machine Learning Engineer",
       "url": "https://www.coinbase.com/careers/positions/7985187?gh_jid=7985187",
@@ -1576,7 +1640,7 @@
       "url": "https://www.coinbase.com/careers/positions/8175441?gh_jid=8175441",
       "location": "Hybrid - San Francisco, CA",
       "level": "entry",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1585,7 +1649,7 @@
       "url": "https://www.coinbase.com/careers/positions/8031260?gh_jid=8031260",
       "location": "Remote - Brazil",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1603,7 +1667,7 @@
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8829033002",
       "location": "Costa Rica",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1612,7 +1676,7 @@
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8091041002",
       "location": "Belgrade, Serbia",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1621,7 +1685,7 @@
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7011263002",
       "location": "San Francisco, California",
       "level": "entry",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": true
     },
     {
@@ -1630,7 +1694,7 @@
       "url": "https://careers.datadoghq.com/detail/7194969/?gh_jid=7194969",
       "location": "Paris, France",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1639,7 +1703,7 @@
       "url": "https://careers.datadoghq.com/detail/6572669/?gh_jid=6572669",
       "location": "New York, New York, USA; Pittsburgh, Pennsylvania, USA",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1652,12 +1716,21 @@
       "phd": false
     },
     {
+      "company": "Deliveroo",
+      "title": "Software Engineer - AI Tooling Core + Applications",
+      "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8437737",
+      "location": "London, United Kingdom - Deliveroo",
+      "level": "open",
+      "last_seen": "2026-12-07",
+      "phd": false
+    },
+    {
       "company": "Descript",
       "title": "Applied Research Scientist, AI Research",
       "url": "https://boards.greenhouse.io/descript/jobs/7967440003?gh_jid=7967440003",
       "location": "San Francisco, CA or Remote, US",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1666,7 +1739,7 @@
       "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8192187",
       "location": "San Francisco, CA; Sunnyvale, CA",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1675,7 +1748,7 @@
       "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8264542",
       "location": "San Francisco, CA; Sunnyvale, CA; Seattle, WA",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1684,7 +1757,7 @@
       "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8283735",
       "location": "San Francisco, CA; Sunnyvale, CA; Seattle, WA",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1693,7 +1766,7 @@
       "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8263726",
       "location": "San Francisco, CA; Sunnyvale, CA; • Seattle, WA",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1702,7 +1775,7 @@
       "url": "https://careers.duolingo.com/jobs/8881612002?gh_jid=8881612002",
       "location": "New York, NY; Pittsburgh, PA",
       "level": "entry",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": true
     },
     {
@@ -1711,7 +1784,7 @@
       "url": "https://epicgames.com/careers/jobs/6134271004?gh_jid=6134271004",
       "location": "Cary,North Carolina,United States",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1720,7 +1793,7 @@
       "url": "https://boards.greenhouse.io/figma/jobs/5707966004?gh_jid=5707966004",
       "location": "San Francisco, CA • New York, NY • United States",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1729,7 +1802,7 @@
       "url": "https://boards.greenhouse.io/figma/jobs/6233043004?gh_jid=6233043004",
       "location": "San Francisco, CA • New York, NY • United States",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1738,7 +1811,7 @@
       "url": "https://boards.greenhouse.io/figma/jobs/6207801004?gh_jid=6207801004",
       "location": "San Francisco, CA • New York, NY",
       "level": "entry",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": true
     },
     {
@@ -1747,7 +1820,7 @@
       "url": "https://boards.greenhouse.io/figma/jobs/5691886004?gh_jid=5691886004",
       "location": "San Francisco, CA • New York, NY • United States",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1756,7 +1829,7 @@
       "url": "https://boards.greenhouse.io/figma/jobs/5551697004?gh_jid=5551697004",
       "location": "London, England",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1765,7 +1838,7 @@
       "url": "https://boards.greenhouse.io/figma/jobs/5551532004?gh_jid=5551532004",
       "location": "San Francisco, CA • New York, NY • United States",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1774,7 +1847,7 @@
       "url": "https://job-boards.greenhouse.io/intercom/jobs/7820671",
       "location": "Dublin, Ireland",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1787,12 +1860,21 @@
       "phd": false
     },
     {
+      "company": "GoFundMe",
+      "title": "Machine Learning Engineer Intern, Summer 2027",
+      "url": "https://job-boards.greenhouse.io/gofundme/jobs/8438752",
+      "location": "San Francisco, CA",
+      "level": "entry",
+      "last_seen": "2026-12-07",
+      "phd": false
+    },
+    {
       "company": "Gusto, Inc.",
       "title": "Enterprise Application AI Engineer",
       "url": "https://job-boards.greenhouse.io/gusto/jobs/7369003",
       "location": "San Francisco, CA - Hybrid",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1810,7 +1892,7 @@
       "url": "https://lucidmotors.com/careers/search/5254390007?gh_jid=5254390007",
       "location": "Southfield, MI",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1819,7 +1901,7 @@
       "url": "https://lucidmotors.com/careers/search/5199878007?gh_jid=5199878007",
       "location": "Southfield, MI",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1828,7 +1910,7 @@
       "url": "https://app.careerpuck.com/job-board/lyft/job/8684440002?gh_jid=8684440002",
       "location": "Toronto, Canada",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1846,7 +1928,7 @@
       "url": "https://app.careerpuck.com/job-board/lyft/job/8817974002?gh_jid=8817974002",
       "location": "San Francisco, CA",
       "level": "entry",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": true
     },
     {
@@ -1855,7 +1937,7 @@
       "url": "https://app.careerpuck.com/job-board/lyft/job/8802332002?gh_jid=8802332002",
       "location": "Toronto, Canada",
       "level": "entry",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1864,7 +1946,7 @@
       "url": "https://job-boards.greenhouse.io/mercury/jobs/6233238004",
       "location": "San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1873,7 +1955,7 @@
       "url": "https://job-boards.greenhouse.io/gomotive/jobs/8785039002",
       "location": "Bangalore, India",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1882,7 +1964,7 @@
       "url": "https://about.nextdoor.com/careers-list/?gh_jid=6005888",
       "location": "US Remote",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1891,7 +1973,7 @@
       "url": "https://nuro.ai/careersitem?gh_jid=8430558",
       "location": "Mountain View, California (HQ)",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1900,7 +1982,7 @@
       "url": "https://nuro.ai/careersitem?gh_jid=8341046",
       "location": "Mountain View, California (HQ)",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1909,7 +1991,7 @@
       "url": "https://nuro.ai/careersitem?gh_jid=5434059",
       "location": "Mountain View, California (HQ)",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1918,7 +2000,7 @@
       "url": "https://nuro.ai/careersitem?gh_jid=7439020",
       "location": "Mountain View, California (HQ)",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1927,7 +2009,7 @@
       "url": "https://nuro.ai/careersitem?gh_jid=5416913",
       "location": "Mountain View, California (HQ)",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1963,7 +2045,7 @@
       "url": "https://nuro.ai/careersitem?gh_jid=8122537",
       "location": "Mountain View, California (HQ)",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1972,7 +2054,7 @@
       "url": "https://nuro.ai/careersitem?gh_jid=6909931",
       "location": "Mountain View, California (HQ)",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1981,7 +2063,7 @@
       "url": "https://nuro.ai/careersitem?gh_jid=8122483",
       "location": "Mountain View, California (HQ)",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1990,7 +2072,7 @@
       "url": "https://nuro.ai/careersitem?gh_jid=6916236",
       "location": "Mountain View, California (HQ)",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -1999,7 +2081,7 @@
       "url": "https://www.observe.ai/position?gh_jid=5254531008",
       "location": "Redwood City, CA (Hybrid)",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -2008,7 +2090,7 @@
       "url": "https://jobs.lever.co/palantir/6b4b087c-4fc6-476d-9e72-e1bc6ac6c62a",
       "location": "New York, NY",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -2017,7 +2099,7 @@
       "url": "https://jobs.lever.co/palantir/67110929-adea-41c3-851a-8882e222d9e4",
       "location": "Seattle, WA",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -2026,7 +2108,7 @@
       "url": "https://jobs.lever.co/palantir/40840cef-bbd7-4557-bb21-cbdcf4be616e",
       "location": "London, United Kingdom",
       "level": "entry",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -2035,7 +2117,7 @@
       "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7473497",
       "location": "Toronto, ON, CA",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -2044,7 +2126,7 @@
       "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7697137",
       "location": "San Francisco, CA, US; Remote, US",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -2053,7 +2135,7 @@
       "url": "https://www.pinterestcareers.com/jobs/?gh_jid=6121450",
       "location": "San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; Remote, US",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -2062,7 +2144,7 @@
       "url": "https://www.pinterestcareers.com/jobs/?gh_jid=6121543",
       "location": "San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -2093,12 +2175,21 @@
       "phd": false
     },
     {
+      "company": "Reddit",
+      "title": "Machine Learning Engineer",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8433778",
+      "location": "San Francisco, CA",
+      "level": "open",
+      "last_seen": "2026-12-07",
+      "phd": false
+    },
+    {
       "company": "Relativity Space",
       "title": "AI Software Engineer I",
       "url": "https://boards.greenhouse.io/relativity/jobs/8726261002?gh_jid=8726261002",
       "location": "Long Beach, California, United States",
       "level": "entry",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -2107,7 +2198,7 @@
       "url": "https://boards.greenhouse.io/relativity/jobs/8726264002?gh_jid=8726264002",
       "location": "Long Beach, California, United States",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -2125,7 +2216,7 @@
       "url": "https://job-boards.greenhouse.io/scaleai/jobs/4751059005",
       "location": "Kuwait City, Kuwait",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -2134,7 +2225,7 @@
       "url": "https://job-boards.greenhouse.io/scaleai/jobs/4665557005",
       "location": "San Francisco, CA; New York, NY",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -2143,7 +2234,7 @@
       "url": "https://job-boards.greenhouse.io/scaleai/jobs/4631848005",
       "location": "Denver, CO; Honolulu, HI; Washington, DC",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -2152,7 +2243,7 @@
       "url": "https://job-boards.greenhouse.io/scaleai/jobs/4728014005",
       "location": "San Francisco, CA; Seattle, WA; New York, NY",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -2161,7 +2252,7 @@
       "url": "https://job-boards.greenhouse.io/scaleai/jobs/4528009005",
       "location": "San Francisco, CA; Seattle, WA; New York, NY",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -2170,7 +2261,7 @@
       "url": "https://job-boards.greenhouse.io/scaleai/jobs/4534631005",
       "location": "San Francisco, CA; Seattle, WA; New York, NY",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -2179,7 +2270,7 @@
       "url": "https://job-boards.greenhouse.io/scaleai/jobs/4675684005",
       "location": "San Francisco, CA",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -2188,7 +2279,7 @@
       "url": "https://job-boards.greenhouse.io/scaleai/jobs/4513943005",
       "location": "New York, NY; San Francisco, CA",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -2197,7 +2288,7 @@
       "url": "https://job-boards.greenhouse.io/scaleai/jobs/4363623005",
       "location": "San Francisco, CA; St. Louis, MO; New York, NY; Washington, DC",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -2206,7 +2297,7 @@
       "url": "https://job-boards.greenhouse.io/scopely/jobs/5456049008?gh_jid=5456049008",
       "location": "US - San Francisco, California, United States",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -2215,7 +2306,7 @@
       "url": "https://sendbird.com/careers?gh_jid=8276676002",
       "location": "Seoul, South Korea",
       "level": "entry",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -2233,7 +2324,7 @@
       "url": "https://job-boards.greenhouse.io/smartsheet/jobs/8232492",
       "location": "Bangalore, INDIA",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -2242,25 +2333,25 @@
       "url": "https://job-boards.greenhouse.io/smartsheet/jobs/8412232",
       "location": " -REMOTE, USA-",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
       "company": "Snorkel AI",
       "title": "Research Scientist - Human-AI Systems",
       "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6208895004",
-      "location": "New York City, NY (Hybrid); San Francisco, CA (Hybrid); United States (Remote)",
+      "location": "New York City, NY (Hybrid); San Francisco, CA (Hybrid)",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
       "company": "Snorkel AI",
       "title": "Research Scientist - RL Training",
       "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6009496004",
-      "location": "New York City, NY (Hybrid); San Francisco, CA (Hybrid); United States (Remote)",
+      "location": "New York City, NY (Hybrid); San Francisco, CA (Hybrid)",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -2269,7 +2360,7 @@
       "url": "https://boards.greenhouse.io/spacex/jobs/8910071002?gh_jid=8910071002",
       "location": "Hawthorne, CA",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -2287,7 +2378,7 @@
       "url": "https://boards.greenhouse.io/spacex/jobs/8880868002?gh_jid=8880868002",
       "location": "Hawthorne, CA",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -2296,7 +2387,7 @@
       "url": "https://boards.greenhouse.io/spacex/jobs/8861900002?gh_jid=8861900002",
       "location": "Hawthorne, CA",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -2305,7 +2396,7 @@
       "url": "https://boards.greenhouse.io/spacex/jobs/8676015002?gh_jid=8676015002",
       "location": "Bastrop, TX",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -2314,7 +2405,7 @@
       "url": "https://boards.greenhouse.io/spacex/jobs/8637712002?gh_jid=8637712002",
       "location": "Redmond, WA",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -2323,7 +2414,7 @@
       "url": "https://boards.greenhouse.io/spacex/jobs/8717350002?gh_jid=8717350002",
       "location": "Palo Alto, CA",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -2332,7 +2423,7 @@
       "url": "https://jobs.lever.co/spotify/19c12e29-b6d4-4d97-9053-48238fb7c381",
       "location": "London",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -2341,7 +2432,7 @@
       "url": "https://stripe.com/jobs/search?gh_jid=8144196",
       "location": "Chicago",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -2368,7 +2459,7 @@
       "url": "https://stripe.com/jobs/search?gh_jid=8243617",
       "location": "Seattle",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -2377,7 +2468,7 @@
       "url": "https://stripe.com/jobs/search?gh_jid=8187574",
       "location": "Seattle, New York City",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -2386,7 +2477,7 @@
       "url": "https://stripe.com/jobs/search?gh_jid=8333074",
       "location": "San Francisco, New York City, Seattle",
       "level": "entry",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": true
     },
     {
@@ -2395,7 +2486,7 @@
       "url": "https://stripe.com/jobs/search?gh_jid=8328662",
       "location": "San Francisco, New York City, Seattle",
       "level": "entry",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": true
     },
     {
@@ -2404,7 +2495,7 @@
       "url": "https://job-boards.greenhouse.io/tanium/jobs/8232146",
       "location": "Addison, TX (Hybrid); Bellevue, WA (Hybrid); Durham, NC (Hybrid); Reston, VA (Hybrid)",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -2413,7 +2504,7 @@
       "url": "https://job-boards.greenhouse.io/tanium/jobs/8335147",
       "location": "Addison, TX (Hybrid); Durham, NC (Hybrid)",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -2422,7 +2513,7 @@
       "url": "https://job-boards.greenhouse.io/togetherai/jobs/4385540007",
       "location": "San Francisco ",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -2431,7 +2522,7 @@
       "url": "https://job-boards.greenhouse.io/togetherai/jobs/5199554007",
       "location": "San Francisco",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -2440,7 +2531,16 @@
       "url": "https://job-boards.greenhouse.io/tripadvisor/jobs/8222892",
       "location": "UK",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
+      "phd": false
+    },
+    {
+      "company": "trivago",
+      "title": "AI Platform Engineer",
+      "url": "https://careers.trivago.com/apply/8963712002.?gh_jid=8963712002",
+      "location": "Düsseldorf",
+      "level": "open",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -2449,7 +2549,7 @@
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8240487",
       "location": "Remote - US",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -2458,7 +2558,7 @@
       "url": "https://job-boards.greenhouse.io/vercel/jobs/6208037004",
       "location": "Hybrid - San Francisco, New York City",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -2467,7 +2567,7 @@
       "url": "https://job-boards.greenhouse.io/vercel/jobs/5798406004",
       "location": "Hybrid - San Francisco",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -2476,7 +2576,7 @@
       "url": "https://careers.withwaymo.com/jobs?gh_jid=8223735",
       "location": "San Francisco, CA, USA",
       "level": "entry",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": true
     },
     {
@@ -2485,7 +2585,7 @@
       "url": "https://careers.withwaymo.com/jobs?gh_jid=8287385",
       "location": "Mountain View, CA, USA",
       "level": "entry",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": true
     },
     {
@@ -2494,7 +2594,7 @@
       "url": "https://careers.withwaymo.com/jobs?gh_jid=8221795",
       "location": "Mountain View, California, USA",
       "level": "entry",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": true
     },
     {
@@ -2503,7 +2603,7 @@
       "url": "https://careers.withwaymo.com/jobs?gh_jid=8233746",
       "location": "Mountain View, CA, USA",
       "level": "entry",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": true
     },
     {
@@ -2512,7 +2612,16 @@
       "url": "https://careers.withwaymo.com/jobs?gh_jid=8221851",
       "location": "Mountain View, California, USA",
       "level": "entry",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
+      "phd": true
+    },
+    {
+      "company": "Waymo",
+      "title": "2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8458009",
+      "location": "Mountain View, California",
+      "level": "entry",
+      "last_seen": "2026-12-07",
       "phd": true
     },
     {
@@ -2521,7 +2630,7 @@
       "url": "https://careers.withwaymo.com/jobs?gh_jid=8212440",
       "location": "Mountain View, CA",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -2530,7 +2639,7 @@
       "url": "https://careers.withwaymo.com/jobs?gh_jid=7309064",
       "location": "Mountain View, CA USA; San Francisco, CA USA",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -2539,7 +2648,7 @@
       "url": "https://careers.withwaymo.com/jobs?gh_jid=8039191",
       "location": "Mountain View, CA, USA; San Francisco, CA, USA; Pittsburgh, PA, USA",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -2548,7 +2657,16 @@
       "url": "https://careers.withwaymo.com/jobs?gh_jid=8212478",
       "location": "Mountain View, CA, USA; San Francisco, CA, USA",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
+      "phd": false
+    },
+    {
+      "company": "Waymo",
+      "title": "Machine Learning Engineer, DRV, Scenes",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8435392",
+      "location": "Mountain View, California, United States, San Francisco, California, United States",
+      "level": "open",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -2557,7 +2675,7 @@
       "url": "https://careers.withwaymo.com/jobs?gh_jid=7905643",
       "location": "MountainView, CA, United States  ",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -2566,7 +2684,7 @@
       "url": "https://careers.withwaymo.com/jobs?gh_jid=6506689",
       "location": "Mountain View, CA, USA; San Francisco, CA, USA",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -2575,7 +2693,7 @@
       "url": "https://careers.withwaymo.com/jobs?gh_jid=6499165",
       "location": "Mountain View, CA, USA",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -2593,7 +2711,7 @@
       "url": "https://careers.withwaymo.com/jobs?gh_jid=8165872",
       "location": "Mountain View, CA, USA; San Francisco, CA, USA; Kirkland, WA, USA; New York City, NY, USA",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -2602,7 +2720,7 @@
       "url": "https://careers.withwaymo.com/jobs?gh_jid=7698498",
       "location": "Taipei, Taiwan; Hsinchu, Taiwan",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -2611,7 +2729,25 @@
       "url": "https://jobs.lever.co/zoox/2347453a-f11f-4dc2-ad14-572bc1f6247f",
       "location": "Foster City, CA",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
+      "phd": false
+    },
+    {
+      "company": "Zoox",
+      "title": "Machine Learning Engineer - Behavior Integration",
+      "url": "https://jobs.lever.co/zoox/efea385b-ccc1-4f07-b0be-0e9c82bd7b07",
+      "location": "Foster City, CA",
+      "level": "open",
+      "last_seen": "2026-12-07",
+      "phd": false
+    },
+    {
+      "company": "Zoox",
+      "title": "Machine Learning Engineer - Planning",
+      "url": "https://jobs.lever.co/zoox/d6b1e528-9f98-4058-933c-5db49ccccb08",
+      "location": "Foster City, CA",
+      "level": "open",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -2620,7 +2756,7 @@
       "url": "https://jobs.lever.co/zoox/06f146c2-25f6-40fd-8393-4f92ce518929",
       "location": "Foster City, CA",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -2629,7 +2765,7 @@
       "url": "https://jobs.lever.co/zoox/2d73563c-8039-4d1b-844c-3953259ba6b1",
       "location": "Foster City, CA",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -2638,7 +2774,7 @@
       "url": "https://jobs.lever.co/zoox/9176aa65-14e3-4f9d-98f9-e755e9777d67",
       "location": "Foster City, CA",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -2656,7 +2792,7 @@
       "url": "https://jobs.lever.co/zoox/91ff6263-49fb-421e-860f-36e7b9bae784",
       "location": "Foster City, CA",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     },
     {
@@ -2665,9 +2801,9 @@
       "url": "https://job-boards.greenhouse.io/zscaler/jobs/5297273007",
       "location": "Zagreb, HRV",
       "level": "open",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
       "phd": false
     }
   ],
-  "generated_at": "2026-11-30T22:42:38+00:00"
+  "generated_at": "2026-12-07T22:59:10+00:00"
 }

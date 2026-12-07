@@ -8,7 +8,7 @@
     "level": "open",
     "posted_at": "2026-11-30T16:35:15-05:00",
     "first_seen": "2026-11-30",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-07",
     "skills": [
       "python",
       "sql",
@@ -34,7 +34,7 @@
     "level": "open",
     "posted_at": "2026-11-30T16:35:16-05:00",
     "first_seen": "2026-11-30",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-07",
     "skills": [
       "python",
       "sql",
@@ -60,7 +60,7 @@
     "level": "open",
     "posted_at": "2026-08-10T10:31:48-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-07",
     "skills": [
       "python",
       "sql",
@@ -72,6 +72,27 @@
       "statistics",
       "machine-learning",
       "mlops",
+      "cross-functional"
+    ],
+    "rules": "31e3fed0fde3"
+  },
+  {
+    "key": "greenhouse:coinbase:8434913",
+    "company": "Coinbase",
+    "title": "Marketing Insights Analyst, Growth Marketing",
+    "url": "https://www.coinbase.com/careers/positions/8434913?gh_jid=8434913",
+    "location": "Remote - USA",
+    "level": "open",
+    "posted_at": "2026-12-01T16:05:13-05:00",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "skills": [
+      "python",
+      "sql",
+      "airflow",
+      "looker",
+      "dashboards",
+      "agents",
       "cross-functional"
     ],
     "rules": "31e3fed0fde3"
@@ -125,6 +146,29 @@
     "rules": "31e3fed0fde3"
   },
   {
+    "key": "greenhouse:flexport:8433187",
+    "company": "Flexport",
+    "title": "Data Analyst I",
+    "url": "https://job-boards.greenhouse.io/flexport/jobs/8433187",
+    "location": "Shanghai, China",
+    "level": "entry",
+    "posted_at": "2026-12-07T02:28:31-05:00",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "skills": [
+      "python",
+      "sql",
+      "dbt",
+      "data-warehouse",
+      "looker",
+      "dashboards",
+      "statistics",
+      "ab-testing",
+      "cross-functional"
+    ],
+    "rules": "31e3fed0fde3"
+  },
+  {
     "key": "greenhouse:flexport:8040985",
     "company": "Flexport",
     "title": "Product Data Analyst",
@@ -133,7 +177,7 @@
     "level": "open",
     "posted_at": "2026-07-01T04:55:09-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-07",
     "skills": [
       "python",
       "sql",
@@ -180,7 +224,7 @@
     "level": "open",
     "posted_at": "2025-11-11T00:37:13-05:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-07",
     "skills": [
       "python",
       "sql",
@@ -230,7 +274,7 @@
     "level": "entry",
     "posted_at": "2026-11-26T10:29:37-05:00",
     "first_seen": "2026-11-30",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-07",
     "skills": [
       "excel",
       "tableau",
@@ -249,7 +293,7 @@
     "level": "open",
     "posted_at": "2025-10-02T11:34:30-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-07",
     "skills": [
       "python",
       "sql",
@@ -272,7 +316,7 @@
     "level": "open",
     "posted_at": "2025-10-02T11:34:30-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-07",
     "skills": [
       "python",
       "sql",
@@ -312,11 +356,11 @@
     "company": "Motive",
     "title": "Data Analyst II",
     "url": "https://job-boards.greenhouse.io/gomotive/jobs/8858120002",
-    "location": "Hybrid - Lahore; Remote - Islamabad",
+    "location": "Remote - Islamabad & Lahore",
     "level": "open",
     "posted_at": "2026-10-06T17:30:14-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-07",
     "skills": [
       "python",
       "sql",
@@ -337,7 +381,7 @@
     "level": "open",
     "posted_at": "2026-10-07T11:27:00-04:00",
     "first_seen": "2026-11-23",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-07",
     "skills": [
       "python",
       "sql",
@@ -362,7 +406,7 @@
     "level": "entry",
     "posted_at": "2026-11-11T14:49:32-05:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-07",
     "skills": [
       "python",
       "sql",
@@ -383,7 +427,7 @@
     "level": "open",
     "posted_at": "2026-05-07T09:01:24-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-07",
     "skills": [
       "sql",
       "data-warehouse",
@@ -432,7 +476,7 @@
     "level": "open",
     "posted_at": "2026-11-23T10:49:52-05:00",
     "first_seen": "2026-11-23",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-07",
     "skills": [
       "sql",
       "excel",
@@ -451,7 +495,7 @@
     "level": "open",
     "posted_at": "2026-08-05T17:01:39-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-07",
     "skills": [
       "python",
       "sql",
@@ -487,7 +531,7 @@
     "level": "open",
     "posted_at": "2023-11-01T13:50:50-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-07",
     "skills": [
       "python",
       "sql",
@@ -508,7 +552,7 @@
     "level": "open",
     "posted_at": "2024-01-09T16:58:15-05:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-07",
     "skills": [
       "python",
       "sql",
@@ -554,7 +598,7 @@
     "level": "entry",
     "posted_at": "2026-10-01T11:05:36-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-07",
     "skills": [
       "sql",
       "data-pipelines",
@@ -574,7 +618,7 @@
     "level": "entry",
     "posted_at": "2026-10-01T11:05:29-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-07",
     "skills": [
       "sql",
       "data-pipelines",
@@ -615,7 +659,7 @@
     "level": "open",
     "posted_at": "2026-03-20T15:17:28+00:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-07",
     "skills": [
       "python",
       "sql",
@@ -639,7 +683,7 @@
     "level": "open",
     "posted_at": "2025-03-19T15:21:59+00:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-07",
     "skills": [
       "sql",
       "communication"
@@ -655,7 +699,7 @@
     "level": "open",
     "posted_at": "2026-11-20T14:44:52+00:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-07",
     "skills": [
       "sql",
       "communication"
@@ -671,7 +715,7 @@
     "level": "open",
     "posted_at": "2026-09-17T14:33:56+00:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-07",
     "skills": [
       "sql",
       "dashboards",
@@ -689,7 +733,7 @@
     "level": "open",
     "posted_at": "2022-07-14T16:40:35+00:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-07",
     "skills": [
       "python",
       "sql",
