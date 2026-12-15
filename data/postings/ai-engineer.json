@@ -31,7 +31,7 @@
     "level": "open",
     "posted_at": "2026-10-16T09:19:05-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "sql",
@@ -56,7 +56,7 @@
     "level": "entry",
     "posted_at": "2026-10-02T17:55:47-04:00",
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "communication",
       "cross-functional"
@@ -72,7 +72,7 @@
     "level": "open",
     "posted_at": "2026-03-22T20:51:17-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "data-pipelines",
@@ -98,7 +98,7 @@
     "level": "open",
     "posted_at": "2026-04-20T19:45:42-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "machine-learning",
       "llm",
@@ -123,7 +123,7 @@
     "level": "entry",
     "posted_at": "2026-11-17T14:17:45-05:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "cpp",
@@ -141,6 +141,34 @@
       "computer-vision",
       "gpu-cuda",
       "communication"
+    ],
+    "rules": "31e3fed0fde3"
+  },
+  {
+    "key": "greenhouse:andurilindustries:5323334007",
+    "company": "Anduril Industries",
+    "title": "AI Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5323334007?gh_jid=5323334007",
+    "location": "Costa Mesa, California, United States",
+    "level": "open",
+    "posted_at": "2026-12-10T12:56:16-05:00",
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15",
+    "skills": [
+      "python",
+      "java",
+      "cpp",
+      "go",
+      "linux",
+      "docker",
+      "kubernetes",
+      "data-pipelines",
+      "dashboards",
+      "machine-learning",
+      "llm",
+      "prompt-engineering",
+      "rag",
+      "agents"
     ],
     "rules": "31e3fed0fde3"
   },
@@ -177,7 +205,7 @@
     "level": "open",
     "posted_at": "2026-07-02T16:12:00-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "cpp",
@@ -196,7 +224,7 @@
     "level": "open",
     "posted_at": "2026-12-07T13:52:40-05:00",
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "cpp",
@@ -224,7 +252,7 @@
     "level": "open",
     "posted_at": "2026-12-07T13:53:49-05:00",
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "cpp",
@@ -240,6 +268,36 @@
       "tensorflow",
       "rag",
       "communication"
+    ],
+    "rules": "31e3fed0fde3"
+  },
+  {
+    "key": "greenhouse:andurilindustries:5209006007",
+    "company": "Anduril Industries",
+    "title": "Machine Learning Tracking Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5209006007?gh_jid=5209006007",
+    "location": "Waltham, Massachusetts, United States",
+    "level": "open",
+    "posted_at": "2026-12-09T17:14:30-05:00",
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15",
+    "skills": [
+      "python",
+      "javascript",
+      "typescript",
+      "cpp",
+      "rust",
+      "oop",
+      "testing",
+      "git",
+      "ci-cd",
+      "react",
+      "nodejs",
+      "rest-apis",
+      "django-flask",
+      "machine-learning",
+      "pytorch",
+      "mlops"
     ],
     "rules": "31e3fed0fde3"
   },
@@ -304,6 +362,36 @@
     "rules": "31e3fed0fde3"
   },
   {
+    "key": "greenhouse:andurilindustries:5322215007",
+    "company": "Anduril Industries",
+    "title": "Machine Learning Tracking Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5322215007?gh_jid=5322215007",
+    "location": "Broomfield, Colorado, United States",
+    "level": "open",
+    "posted_at": "2026-12-09T17:15:31-05:00",
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15",
+    "skills": [
+      "python",
+      "javascript",
+      "typescript",
+      "cpp",
+      "rust",
+      "oop",
+      "testing",
+      "git",
+      "ci-cd",
+      "react",
+      "nodejs",
+      "rest-apis",
+      "django-flask",
+      "machine-learning",
+      "pytorch",
+      "mlops"
+    ],
+    "rules": "31e3fed0fde3"
+  },
+  {
     "key": "greenhouse:andurilindustries:5195642007",
     "company": "Anduril Industries",
     "title": "Software Engineer - ML Infrastructure",
@@ -312,7 +400,7 @@
     "level": "open",
     "posted_at": "2026-07-27T11:41:26-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "rust",
@@ -337,7 +425,7 @@
     "level": "open",
     "posted_at": "2026-11-12T15:30:24-05:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "linux",
       "data-pipelines",
@@ -382,7 +470,7 @@
     "level": "open",
     "posted_at": "2025-03-31T14:08:49-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "kubernetes",
@@ -404,7 +492,7 @@
     "level": "open",
     "posted_at": "2026-10-06T16:06:00-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "statistics",
       "llm",
@@ -439,7 +527,7 @@
     "level": "open",
     "posted_at": "2026-09-28T22:57:03-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "llm",
       "model-evaluation",
@@ -456,7 +544,7 @@
     "level": "open",
     "posted_at": "2026-11-18T11:26:55-05:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "typescript",
@@ -478,7 +566,7 @@
     "level": "open",
     "posted_at": "2026-01-08T15:47:40-05:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "typescript",
@@ -501,7 +589,7 @@
     "level": "open",
     "posted_at": "2026-08-20T09:01:59-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "llm",
       "prompt-engineering",
@@ -537,7 +625,7 @@
     "level": "open",
     "posted_at": "2026-10-06T20:00:19-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "typescript",
@@ -560,7 +648,7 @@
     "level": "open",
     "posted_at": "2026-09-23T05:01:26-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "llm",
@@ -598,7 +686,7 @@
     "level": "open",
     "posted_at": "2026-10-15T18:50:02-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "machine-learning",
       "llm",
@@ -618,7 +706,7 @@
     "level": "open",
     "posted_at": "2026-09-04T11:26:23-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "llm",
       "model-evaluation",
@@ -636,7 +724,7 @@
     "level": "open",
     "posted_at": "2026-07-21T17:13:51-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "distributed-systems",
@@ -657,7 +745,7 @@
     "level": "open",
     "posted_at": "2025-10-09T14:32:16-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "data-pipelines",
@@ -678,7 +766,7 @@
     "level": "open",
     "posted_at": "2026-09-29T15:03:34-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "cpp",
@@ -703,7 +791,7 @@
     "level": "open",
     "posted_at": "2026-09-29T15:03:37-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "cpp",
@@ -718,6 +806,26 @@
     "rules": "31e3fed0fde3"
   },
   {
+    "key": "greenhouse:anthropic:5506000008",
+    "company": "Anthropic",
+    "title": "Research Engineer / Scientist,  Pretraining Alignment",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506000008",
+    "location": "New York City, NY; San Francisco, CA | New York City, NY; Seattle, WA",
+    "level": "open",
+    "posted_at": "2026-12-08T19:30:24-05:00",
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15",
+    "skills": [
+      "data-pipelines",
+      "machine-learning",
+      "deep-learning",
+      "reinforcement-learning",
+      "model-evaluation",
+      "communication"
+    ],
+    "rules": "31e3fed0fde3"
+  },
+  {
     "key": "greenhouse:anthropic:4631822008",
     "company": "Anthropic",
     "title": "Research Engineer / Scientist, Alignment",
@@ -726,7 +834,7 @@
     "level": "open",
     "posted_at": "2025-04-14T16:30:00-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "kubernetes",
@@ -743,13 +851,13 @@
   {
     "key": "greenhouse:anthropic:5468947008",
     "company": "Anthropic",
-    "title": "Research Engineer / Scientist, Pre-training",
+    "title": "Research Engineer / Scientist, Pretraining",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5468947008",
     "location": "Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY",
     "level": "open",
     "posted_at": "2026-11-01T23:16:27-05:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "operating-systems",
@@ -773,7 +881,7 @@
     "level": "open",
     "posted_at": "2026-11-16T16:28:41-05:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "llm",
       "agents",
@@ -811,7 +919,7 @@
     "level": "open",
     "posted_at": "2026-06-11T17:47:04-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "concurrency",
@@ -835,7 +943,7 @@
     "level": "open",
     "posted_at": "2026-11-08T14:12:32-05:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "machine-learning",
       "llm",
@@ -852,7 +960,7 @@
     "level": "open",
     "posted_at": "2026-09-07T04:25:53-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "machine-learning",
       "llm",
@@ -869,7 +977,7 @@
     "level": "open",
     "posted_at": "2026-11-06T03:10:22-05:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "machine-learning",
       "llm",
@@ -886,7 +994,7 @@
     "level": "open",
     "posted_at": "2025-11-07T17:35:29-05:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "java",
@@ -912,7 +1020,7 @@
     "level": "open",
     "posted_at": "2025-04-01T16:39:21-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "cpp",
@@ -942,7 +1050,7 @@
     "level": "open",
     "posted_at": "2026-02-11T12:34:39-05:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "cpp",
@@ -972,7 +1080,7 @@
     "level": "open",
     "posted_at": "2026-04-23T10:43:13-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "distributed-systems",
       "machine-learning",
@@ -991,7 +1099,7 @@
     "level": "open",
     "posted_at": "2026-04-23T10:35:36-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "distributed-systems",
       "machine-learning",
@@ -1010,7 +1118,7 @@
     "level": "open",
     "posted_at": "2026-04-28T03:53:55-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "observability",
@@ -1031,7 +1139,7 @@
     "level": "open",
     "posted_at": "2026-02-16T19:22:51-05:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "operating-systems",
@@ -1055,7 +1163,7 @@
     "level": "open",
     "posted_at": "2025-09-30T16:35:48-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "distributed-systems",
       "observability",
@@ -1076,7 +1184,7 @@
     "level": "open",
     "posted_at": "2025-09-30T16:38:17-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "distributed-systems",
       "observability",
@@ -1097,7 +1205,7 @@
     "level": "open",
     "posted_at": "2025-04-01T19:41:06-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "distributed-systems",
@@ -1118,7 +1226,7 @@
     "level": "open",
     "posted_at": "2026-02-12T03:43:42-05:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "distributed-systems",
@@ -1139,7 +1247,7 @@
     "level": "open",
     "posted_at": "2025-10-14T20:44:37-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "cpp",
@@ -1164,7 +1272,7 @@
     "level": "open",
     "posted_at": "2026-06-22T07:06:02-04:00",
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "machine-learning",
@@ -1181,7 +1289,7 @@
     "level": "open",
     "posted_at": "2025-11-07T17:47:14-05:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "deep-learning",
@@ -1198,7 +1306,7 @@
     "level": "open",
     "posted_at": "2026-10-23T18:42:38-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "data-structures-algorithms",
       "distributed-systems",
@@ -1218,7 +1326,7 @@
     "level": "open",
     "posted_at": "2026-06-24T17:25:10-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "git",
       "agents",
@@ -1235,7 +1343,7 @@
     "level": "open",
     "posted_at": "2026-06-24T17:03:04-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "data-modeling",
       "llm",
@@ -1252,7 +1360,7 @@
     "level": "open",
     "posted_at": "2026-08-18T03:33:24-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "sql",
@@ -1284,7 +1392,7 @@
     "level": "open",
     "posted_at": "2026-06-08T11:33:58-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "sql",
@@ -1358,7 +1466,7 @@
     "level": "open",
     "posted_at": "2026-12-01T11:46:41-05:00",
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "cross-functional"
     ],
@@ -1398,7 +1506,7 @@
     "level": "entry",
     "posted_at": "2026-09-08T18:22:07-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "git",
@@ -1420,7 +1528,7 @@
     "level": "open",
     "posted_at": "2026-07-07T10:21:00-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "microservices",
@@ -1464,7 +1572,7 @@
     "level": "open",
     "posted_at": "2026-10-12T15:17:57-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "testing",
@@ -1482,6 +1590,35 @@
     "rules": "31e3fed0fde3"
   },
   {
+    "key": "greenhouse:databricks:8878948002",
+    "company": "Databricks",
+    "title": "AI Engineer, AI FDE",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878948002",
+    "location": "Bengaluru, India",
+    "level": "open",
+    "posted_at": "2026-12-11T00:16:32-05:00",
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15",
+    "skills": [
+      "aws",
+      "gcp",
+      "azure",
+      "spark",
+      "statistics",
+      "pandas",
+      "machine-learning",
+      "pytorch",
+      "scikit-learn",
+      "llm",
+      "rag",
+      "agents",
+      "fine-tuning",
+      "mlops",
+      "cross-functional"
+    ],
+    "rules": "31e3fed0fde3"
+  },
+  {
     "key": "greenhouse:databricks:8091041002",
     "company": "Databricks",
     "title": "Applied AI Engineer",
@@ -1490,11 +1627,40 @@
     "level": "open",
     "posted_at": "2025-08-15T04:37:01-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "machine-learning",
       "agents",
       "mlops"
+    ],
+    "rules": "31e3fed0fde3"
+  },
+  {
+    "key": "greenhouse:databricks:8878949002",
+    "company": "Databricks",
+    "title": "Evergreen - AI Engineer, AI FDE",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878949002",
+    "location": "Mumbai, India",
+    "level": "open",
+    "posted_at": "2026-12-11T00:16:28-05:00",
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15",
+    "skills": [
+      "aws",
+      "gcp",
+      "azure",
+      "spark",
+      "statistics",
+      "pandas",
+      "machine-learning",
+      "pytorch",
+      "scikit-learn",
+      "llm",
+      "rag",
+      "agents",
+      "fine-tuning",
+      "mlops",
+      "cross-functional"
     ],
     "rules": "31e3fed0fde3"
   },
@@ -1507,7 +1673,7 @@
     "level": "entry",
     "posted_at": "2023-11-07T16:36:32-05:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "deep-learning",
       "pytorch",
@@ -1526,7 +1692,7 @@
     "level": "open",
     "posted_at": "2025-08-27T10:34:20-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "cpp",
@@ -1557,7 +1723,7 @@
     "level": "open",
     "posted_at": "2025-04-18T09:35:13-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "observability",
       "data-pipelines",
@@ -1583,7 +1749,7 @@
     "level": "open",
     "posted_at": "2025-01-24T09:48:23-05:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "observability",
       "data-pipelines",
@@ -1626,7 +1792,7 @@
     "level": "open",
     "posted_at": "2026-12-02T07:59:34-05:00",
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "sql",
@@ -1649,7 +1815,7 @@
     "level": "open",
     "posted_at": "2026-08-24T20:18:24-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "machine-learning",
       "deep-learning",
@@ -1672,7 +1838,7 @@
     "level": "open",
     "posted_at": "2026-10-13T16:21:21-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "go",
@@ -1726,7 +1892,7 @@
     "level": "open",
     "posted_at": "2026-10-14T20:31:07-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "operating-systems",
@@ -1781,7 +1947,7 @@
     "level": "entry",
     "posted_at": "2026-10-12T12:00:11-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "cross-functional"
     ],
@@ -1796,7 +1962,7 @@
     "level": "open",
     "posted_at": "2026-08-11T12:38:01-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "observability",
@@ -1818,7 +1984,7 @@
     "level": "open",
     "posted_at": "2026-08-11T12:38:01-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "observability",
@@ -1840,7 +2006,7 @@
     "level": "open",
     "posted_at": "2026-08-12T16:16:53-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "observability",
@@ -1862,7 +2028,7 @@
     "level": "open",
     "posted_at": "2025-12-17T13:52:04-05:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "java",
@@ -1882,6 +2048,27 @@
     "rules": "31e3fed0fde3"
   },
   {
+    "key": "greenhouse:figma:6283943004",
+    "company": "Figma",
+    "title": "AI Engineer",
+    "url": "https://boards.greenhouse.io/figma/jobs/6283943004?gh_jid=6283943004",
+    "location": "San Francisco, CA • New York, NY • United States",
+    "level": "open",
+    "posted_at": "2026-12-14T11:00:08-05:00",
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15",
+    "skills": [
+      "python",
+      "sql",
+      "system-design",
+      "dashboards",
+      "data-visualization",
+      "agents",
+      "cross-functional"
+    ],
+    "rules": "31e3fed0fde3"
+  },
+  {
     "key": "greenhouse:figma:6233043004",
     "company": "Figma",
     "title": "AI Engineer, Internal Tools",
@@ -1890,7 +2077,7 @@
     "level": "open",
     "posted_at": "2026-10-27T14:11:12-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "system-design",
       "observability",
@@ -1912,7 +2099,7 @@
     "level": "entry",
     "posted_at": "2026-10-05T13:58:07-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "machine-learning",
@@ -1934,7 +2121,7 @@
     "level": "open",
     "posted_at": "2025-11-01T15:10:47-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "typescript",
@@ -1955,7 +2142,7 @@
     "level": "open",
     "posted_at": "2025-06-02T05:59:53-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "statistics",
       "machine-learning",
@@ -1974,7 +2161,7 @@
     "level": "open",
     "posted_at": "2025-06-02T05:52:39-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "typescript",
       "react",
@@ -1993,7 +2180,7 @@
     "level": "open",
     "posted_at": "2025-06-02T06:24:11-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "cpp",
@@ -2073,6 +2260,22 @@
     "rules": "31e3fed0fde3"
   },
   {
+    "key": "greenhouse:fivetran:8225825003",
+    "company": "Fivetran",
+    "title": "AI Technical Engineer",
+    "url": "https://www.fivetran.com/careers/job?gh_jid=8225825003",
+    "location": "Denver, Colorado, United States, AMER; Oakland, California, United States, AMER; USA - Austin (dbt)",
+    "level": "open",
+    "posted_at": "2026-12-08T12:57:51-05:00",
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15",
+    "skills": [
+      "data-warehouse",
+      "cross-functional"
+    ],
+    "rules": "31e3fed0fde3"
+  },
+  {
     "key": "greenhouse:gitlab:8940982002",
     "company": "GitLab",
     "title": "Applied AI Engineer, Enterprise AI",
@@ -2108,7 +2311,7 @@
     "level": "entry",
     "posted_at": "2026-12-02T18:21:55-05:00",
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "sql",
       "testing",
@@ -2145,7 +2348,7 @@
     "level": "open",
     "posted_at": "2025-11-21T12:44:04-05:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "javascript",
@@ -2228,7 +2431,7 @@
     "level": "open",
     "posted_at": "2026-08-05T15:56:55-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "cpp",
@@ -2251,7 +2454,7 @@
     "level": "open",
     "posted_at": "2026-08-06T00:09:50-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "statistics",
@@ -2301,7 +2504,7 @@
     "level": "entry",
     "posted_at": "2026-10-06T16:01:21-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "sql",
@@ -2326,7 +2529,7 @@
     "level": "entry",
     "posted_at": "2026-09-11T15:58:05-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "oop",
@@ -2347,7 +2550,7 @@
     "level": "open",
     "posted_at": "2026-10-23T11:09:13-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "typescript",
       "react",
@@ -2364,7 +2567,7 @@
     "level": "open",
     "posted_at": "2026-10-06T14:16:38-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "cpp",
@@ -2390,7 +2593,7 @@
     "level": "open",
     "posted_at": "2024-05-31T13:03:01-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "statistics",
       "machine-learning"
@@ -2406,7 +2609,7 @@
     "level": "open",
     "posted_at": "2026-11-30T14:12:35-05:00",
     "first_seen": "2026-11-30",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "machine-learning",
@@ -2424,7 +2627,7 @@
     "level": "open",
     "posted_at": "2026-11-16T18:29:06-05:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "data-pipelines",
@@ -2443,7 +2646,7 @@
     "level": "open",
     "posted_at": "2023-11-03T15:18:28-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "cpp",
@@ -2462,7 +2665,7 @@
     "level": "open",
     "posted_at": "2026-02-19T00:31:38-05:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "cpp",
@@ -2482,7 +2685,7 @@
     "level": "open",
     "posted_at": "2023-10-17T17:24:35-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "cpp",
@@ -2669,7 +2872,7 @@
     "level": "open",
     "posted_at": "2026-06-12T19:13:49-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "javascript",
@@ -2684,6 +2887,46 @@
     "rules": "31e3fed0fde3"
   },
   {
+    "key": "lever:palantir:8ed92b23-7e85-4659-84fb-87229d35632c",
+    "company": "Palantir",
+    "title": "Full Stack Software Engineer - Sovereign AI Platform",
+    "url": "https://jobs.lever.co/palantir/8ed92b23-7e85-4659-84fb-87229d35632c",
+    "location": "New York, NY",
+    "level": "open",
+    "posted_at": "2026-12-14T23:59:45+00:00",
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15",
+    "skills": [
+      "javascript",
+      "data-structures-algorithms",
+      "ci-cd",
+      "rest-apis",
+      "agents",
+      "communication"
+    ],
+    "rules": "31e3fed0fde3"
+  },
+  {
+    "key": "lever:palantir:ed33f634-71ca-47d4-89c0-9bb1eaea1878",
+    "company": "Palantir",
+    "title": "Full Stack Software Engineer - Sovereign AI Platform",
+    "url": "https://jobs.lever.co/palantir/ed33f634-71ca-47d4-89c0-9bb1eaea1878",
+    "location": "London, United Kingdom",
+    "level": "open",
+    "posted_at": "2026-12-15T00:03:40+00:00",
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15",
+    "skills": [
+      "javascript",
+      "data-structures-algorithms",
+      "ci-cd",
+      "rest-apis",
+      "agents",
+      "communication"
+    ],
+    "rules": "31e3fed0fde3"
+  },
+  {
     "key": "lever:palantir:6b4b087c-4fc6-476d-9e72-e1bc6ac6c62a",
     "company": "Palantir",
     "title": "Software Engineer - Applied AI, Defense Applications",
@@ -2692,7 +2935,7 @@
     "level": "open",
     "posted_at": "2026-11-02T22:20:40+00:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "java",
@@ -2718,7 +2961,7 @@
     "level": "open",
     "posted_at": "2026-11-02T22:21:06+00:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "java",
@@ -2744,7 +2987,7 @@
     "level": "open",
     "posted_at": "2026-07-22T22:12:20+00:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "cpp",
@@ -2768,7 +3011,7 @@
     "level": "entry",
     "posted_at": "2026-11-05T18:34:04+00:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "java",
@@ -2793,7 +3036,7 @@
     "level": "entry",
     "posted_at": "2026-11-05T18:29:35+00:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "java",
@@ -2818,7 +3061,7 @@
     "level": "open",
     "posted_at": "2025-12-22T19:05:53-05:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "sql",
       "spark",
@@ -2839,7 +3082,7 @@
     "level": "open",
     "posted_at": "2026-03-10T19:56:48-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "sql",
       "machine-learning",
@@ -2856,7 +3099,7 @@
     "level": "open",
     "posted_at": "2024-07-24T10:56:17-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "sql",
       "spark",
@@ -2878,7 +3121,7 @@
     "level": "open",
     "posted_at": "2024-07-23T19:10:09-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "sql",
       "spark",
@@ -3000,7 +3243,7 @@
     "level": "entry",
     "posted_at": "2026-08-18T15:29:08-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "sql",
@@ -3029,7 +3272,7 @@
     "level": "open",
     "posted_at": "2026-08-18T16:11:27-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "sql",
@@ -3074,6 +3317,40 @@
     "rules": "31e3fed0fde3"
   },
   {
+    "key": "greenhouse:samsara:8430056",
+    "company": "Samsara",
+    "title": "Applied Scientist, Safety AI",
+    "url": "https://www.samsara.com/company/careers/roles/8430056?gh_jid=8430056",
+    "location": "Remote - DC; Remote - NYC; Remote - SF Bay Area; Remote - US",
+    "level": "open",
+    "posted_at": "2026-12-14T16:58:07-05:00",
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15",
+    "skills": [
+      "machine-learning",
+      "fine-tuning",
+      "computer-vision"
+    ],
+    "rules": "31e3fed0fde3"
+  },
+  {
+    "key": "greenhouse:samsara:8478587",
+    "company": "Samsara",
+    "title": "Applied Scientist, Safety AI",
+    "url": "https://www.samsara.com/company/careers/roles/8478587?gh_jid=8478587",
+    "location": "Remote - Calgary; Remote - Canada; Remote - Montreal; Remote - Toronto",
+    "level": "open",
+    "posted_at": "2026-12-14T16:58:09-05:00",
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15",
+    "skills": [
+      "machine-learning",
+      "fine-tuning",
+      "computer-vision"
+    ],
+    "rules": "31e3fed0fde3"
+  },
+  {
     "key": "greenhouse:scaleai:4751059005",
     "company": "Scale AI",
     "title": "Applied AI Engineer",
@@ -3082,7 +3359,7 @@
     "level": "open",
     "posted_at": "2026-11-06T09:23:21-05:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "java",
@@ -3110,21 +3387,21 @@
     "level": "open",
     "posted_at": "2026-02-23T19:15:38-05:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "sql",
-      "javascript",
       "typescript",
-      "distributed-systems",
+      "go",
       "kubernetes",
+      "ci-cd",
+      "terraform",
+      "observability",
       "aws",
       "gcp",
       "azure",
-      "data-warehouse",
       "llm",
-      "rag",
-      "communication"
+      "rag"
     ],
     "rules": "31e3fed0fde3"
   },
@@ -3137,7 +3414,7 @@
     "level": "open",
     "posted_at": "2025-11-18T17:39:10-05:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "data-structures-algorithms",
@@ -3166,7 +3443,7 @@
     "level": "open",
     "posted_at": "2026-08-26T14:51:42-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "machine-learning",
       "deep-learning",
@@ -3186,7 +3463,7 @@
     "level": "open",
     "posted_at": "2025-02-11T00:40:13-05:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "machine-learning",
       "deep-learning",
@@ -3207,7 +3484,7 @@
     "level": "open",
     "posted_at": "2025-03-10T14:15:35-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "machine-learning",
       "pytorch",
@@ -3229,7 +3506,7 @@
     "level": "open",
     "posted_at": "2026-03-20T14:48:59-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "machine-learning",
       "agents",
@@ -3246,7 +3523,7 @@
     "level": "open",
     "posted_at": "2025-01-07T14:37:44-05:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "sql",
@@ -3272,7 +3549,7 @@
     "level": "open",
     "posted_at": "2024-02-15T11:18:14-05:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "testing",
       "docker",
@@ -3317,7 +3594,7 @@
     "level": "entry",
     "posted_at": "2025-11-19T03:41:26-05:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "ci-cd",
@@ -3367,7 +3644,7 @@
     "level": "open",
     "posted_at": "2026-09-25T01:21:14-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "sql",
@@ -3400,7 +3677,7 @@
     "level": "open",
     "posted_at": "2026-11-23T14:38:33-05:00",
     "first_seen": "2026-11-23",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "typescript",
@@ -3424,7 +3701,7 @@
     "level": "open",
     "posted_at": "2026-09-25T16:17:42-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "git",
       "machine-learning",
@@ -3447,7 +3724,7 @@
     "level": "open",
     "posted_at": "2026-05-29T17:22:40-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "kubernetes",
@@ -3465,6 +3742,33 @@
     "rules": "31e3fed0fde3"
   },
   {
+    "key": "greenhouse:spacex:8979474002",
+    "company": "SpaceX",
+    "title": "AI Software Engineer (Starship Launch Engineering)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8979474002?gh_jid=8979474002",
+    "location": "Starbase, TX",
+    "level": "open",
+    "posted_at": "2026-12-09T16:58:36-05:00",
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15",
+    "skills": [
+      "python",
+      "system-design",
+      "git",
+      "linux",
+      "docker",
+      "kubernetes",
+      "observability",
+      "machine-learning",
+      "pytorch",
+      "llm",
+      "agents",
+      "fine-tuning",
+      "model-evaluation"
+    ],
+    "rules": "31e3fed0fde3"
+  },
+  {
     "key": "greenhouse:spacex:8910071002",
     "company": "SpaceX",
     "title": "AI Software Engineer (Vehicle Engineering)",
@@ -3473,7 +3777,7 @@
     "level": "open",
     "posted_at": "2026-10-23T15:46:55-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "git",
@@ -3714,7 +4018,7 @@
     "level": "open",
     "posted_at": "2026-10-08T20:39:23-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "sql",
@@ -3746,7 +4050,7 @@
     "level": "open",
     "posted_at": "2026-10-01T18:55:39-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "cpp",
@@ -3771,7 +4075,7 @@
     "level": "open",
     "posted_at": "2026-10-01T18:55:41-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "cpp",
@@ -3796,7 +4100,7 @@
     "level": "open",
     "posted_at": "2026-10-01T18:55:43-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "cpp",
@@ -3821,7 +4125,7 @@
     "level": "open",
     "posted_at": "2026-10-01T18:55:44-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "cpp",
@@ -3846,7 +4150,7 @@
     "level": "open",
     "posted_at": "2026-08-04T12:06:43-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "cpp",
       "c-lang",
@@ -3867,7 +4171,7 @@
     "level": "open",
     "posted_at": "2026-07-19T02:31:00-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "sql",
@@ -3900,7 +4204,7 @@
     "level": "open",
     "posted_at": "2026-08-19T11:41:33-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "sql",
@@ -3957,7 +4261,7 @@
     "level": "open",
     "posted_at": "2026-10-07T11:39:36-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "ruby",
@@ -4055,7 +4359,7 @@
     "level": "open",
     "posted_at": "2026-11-10T10:52:46-05:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "statistics",
       "ab-testing",
@@ -4078,7 +4382,7 @@
     "level": "entry",
     "posted_at": "2026-10-30T12:19:26-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "scala",
@@ -4103,7 +4407,7 @@
     "level": "entry",
     "posted_at": "2026-10-30T12:19:21-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "scala",
@@ -4128,7 +4432,7 @@
     "level": "entry",
     "posted_at": "2026-10-30T12:19:28-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "scala",
@@ -4153,7 +4457,7 @@
     "level": "entry",
     "posted_at": "2026-10-30T12:19:24-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "scala",
@@ -4178,7 +4482,7 @@
     "level": "open",
     "posted_at": "2026-10-21T12:30:12-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "data-pipelines",
@@ -4204,7 +4508,7 @@
     "level": "open",
     "posted_at": "2026-11-06T11:46:38-05:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "java",
@@ -4237,7 +4541,7 @@
     "level": "open",
     "posted_at": "2024-06-06T15:12:19-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "rust",
@@ -4260,7 +4564,7 @@
     "level": "open",
     "posted_at": "2026-07-30T12:52:05-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "machine-learning",
@@ -4283,7 +4587,7 @@
     "level": "open",
     "posted_at": "2026-09-22T07:20:59-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "sql",
@@ -4313,7 +4617,7 @@
     "level": "open",
     "posted_at": "2026-12-04T09:08:11-05:00",
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "go",
       "rust",
@@ -4355,6 +4659,96 @@
     "rules": "31e3fed0fde3"
   },
   {
+    "key": "greenhouse:twilio:8476922",
+    "company": "Twilio",
+    "title": "Machine Learning Engineer L2",
+    "url": "https://job-boards.greenhouse.io/twilio/jobs/8476922",
+    "location": "Remote - US",
+    "level": "open",
+    "posted_at": "2026-12-12T10:27:33-05:00",
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15",
+    "skills": [
+      "python",
+      "sql",
+      "java",
+      "distributed-systems",
+      "system-design",
+      "testing",
+      "git",
+      "docker",
+      "kubernetes",
+      "ci-cd",
+      "observability",
+      "aws",
+      "gcp",
+      "azure",
+      "nosql",
+      "spark",
+      "kafka",
+      "airflow",
+      "data-warehouse",
+      "data-pipelines",
+      "data-modeling",
+      "elasticsearch-search",
+      "statistics",
+      "machine-learning",
+      "llm",
+      "rag",
+      "fine-tuning",
+      "model-evaluation",
+      "mlops",
+      "communication",
+      "agile",
+      "cross-functional"
+    ],
+    "rules": "31e3fed0fde3"
+  },
+  {
+    "key": "greenhouse:twilio:8476926",
+    "company": "Twilio",
+    "title": "Machine Learning Engineer L3",
+    "url": "https://job-boards.greenhouse.io/twilio/jobs/8476926",
+    "location": "Remote - US",
+    "level": "open",
+    "posted_at": "2026-12-12T10:38:35-05:00",
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15",
+    "skills": [
+      "python",
+      "sql",
+      "java",
+      "distributed-systems",
+      "system-design",
+      "testing",
+      "git",
+      "docker",
+      "kubernetes",
+      "ci-cd",
+      "observability",
+      "aws",
+      "gcp",
+      "azure",
+      "nosql",
+      "spark",
+      "kafka",
+      "airflow",
+      "data-modeling",
+      "elasticsearch-search",
+      "statistics",
+      "machine-learning",
+      "llm",
+      "rag",
+      "fine-tuning",
+      "model-evaluation",
+      "mlops",
+      "communication",
+      "agile",
+      "cross-functional"
+    ],
+    "rules": "31e3fed0fde3"
+  },
+  {
     "key": "greenhouse:vercel:6208037004",
     "company": "Vercel",
     "title": "Machine Learning Engineer, Trust & Safety",
@@ -4386,7 +4780,7 @@
     "level": "open",
     "posted_at": "2026-02-12T13:44:39-05:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "javascript",
       "typescript",
@@ -4394,6 +4788,27 @@
       "machine-learning",
       "communication",
       "cross-functional"
+    ],
+    "rules": "31e3fed0fde3"
+  },
+  {
+    "key": "greenhouse:waymo:8464008",
+    "company": "Waymo",
+    "title": "2027 Summer Intern, BS/MS, Machine Learning Engineer",
+    "url": "https://careers.withwaymo.com/jobs?gh_jid=8464008",
+    "location": "Mountain View, California",
+    "level": "entry",
+    "posted_at": "2026-12-08T15:02:42-05:00",
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15",
+    "skills": [
+      "python",
+      "cpp",
+      "machine-learning",
+      "deep-learning",
+      "llm",
+      "fine-tuning",
+      "reinforcement-learning"
     ],
     "rules": "31e3fed0fde3"
   },
@@ -4406,7 +4821,7 @@
     "level": "entry",
     "posted_at": "2026-09-22T16:22:25-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "sql",
@@ -4435,7 +4850,7 @@
     "level": "entry",
     "posted_at": "2026-10-23T15:55:17-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "machine-learning",
@@ -4455,7 +4870,7 @@
     "level": "entry",
     "posted_at": "2026-09-21T17:30:27-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "sql",
@@ -4486,7 +4901,7 @@
     "level": "entry",
     "posted_at": "2026-09-25T17:01:50-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "machine-learning",
@@ -4508,7 +4923,7 @@
     "level": "entry",
     "posted_at": "2026-09-21T17:40:43-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "sql",
@@ -4531,7 +4946,7 @@
     "level": "entry",
     "posted_at": "2026-12-07T14:47:50-05:00",
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "cpp",
@@ -4552,7 +4967,7 @@
     "level": "open",
     "posted_at": "2026-10-13T09:20:32-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "cpp",
       "distributed-systems",
@@ -4571,7 +4986,7 @@
     "level": "open",
     "posted_at": "2025-10-08T15:48:21-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "cpp",
@@ -4593,7 +5008,7 @@
     "level": "open",
     "posted_at": "2026-06-30T14:18:55-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "cpp",
@@ -4615,7 +5030,7 @@
     "level": "open",
     "posted_at": "2026-09-18T13:08:17-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "cpp",
@@ -4630,38 +5045,15 @@
     "rules": "31e3fed0fde3"
   },
   {
-    "key": "greenhouse:waymo:8435392",
-    "company": "Waymo",
-    "title": "Machine Learning Engineer, DRV, Scenes",
-    "url": "https://careers.withwaymo.com/jobs?gh_jid=8435392",
-    "location": "Mountain View, California, United States, San Francisco, California, United States",
-    "level": "open",
-    "posted_at": "2026-12-01T17:09:06-05:00",
-    "first_seen": "2026-12-07",
-    "last_seen": "2026-12-07",
-    "skills": [
-      "python",
-      "sql",
-      "cpp",
-      "spark",
-      "machine-learning",
-      "pytorch",
-      "tensorflow",
-      "model-evaluation",
-      "mlops"
-    ],
-    "rules": "31e3fed0fde3"
-  },
-  {
     "key": "greenhouse:waymo:7905643",
     "company": "Waymo",
     "title": "Machine Learning Engineer, Marketplace Pricing",
     "url": "https://careers.withwaymo.com/jobs?gh_jid=7905643",
-    "location": "MountainView, CA, United States  ",
+    "location": "Mountain View, CA, United States  ",
     "level": "open",
     "posted_at": "2026-05-12T14:17:31-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "cpp",
       "distributed-systems",
@@ -4678,7 +5070,7 @@
     "level": "open",
     "posted_at": "2025-04-28T18:13:11-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "cpp",
@@ -4693,6 +5085,29 @@
     "rules": "31e3fed0fde3"
   },
   {
+    "key": "greenhouse:waymo:8435392",
+    "company": "Waymo",
+    "title": "Machine Learning Engineer, Scenes, Traffic Controls",
+    "url": "https://careers.withwaymo.com/jobs?gh_jid=8435392",
+    "location": "Mountain View, California, United States, San Francisco, California, United States",
+    "level": "open",
+    "posted_at": "2026-12-01T17:09:06-05:00",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
+    "skills": [
+      "python",
+      "sql",
+      "cpp",
+      "spark",
+      "machine-learning",
+      "pytorch",
+      "tensorflow",
+      "model-evaluation",
+      "mlops"
+    ],
+    "rules": "31e3fed0fde3"
+  },
+  {
     "key": "greenhouse:waymo:6499165",
     "company": "Waymo",
     "title": "Machine Learning Engineer, Simulation Realism",
@@ -4701,7 +5116,7 @@
     "level": "open",
     "posted_at": "2025-01-23T15:11:17-05:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "machine-learning",
       "deep-learning",
@@ -4741,7 +5156,7 @@
     "level": "open",
     "posted_at": "2026-08-29T22:06:16-04:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "machine-learning",
       "llm",
@@ -4776,7 +5191,7 @@
     "level": "open",
     "posted_at": "2026-10-12T21:59:45+00:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "machine-learning",
@@ -4796,7 +5211,7 @@
     "level": "open",
     "posted_at": "2026-12-01T23:51:49+00:00",
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "cpp",
@@ -4817,7 +5232,7 @@
     "level": "open",
     "posted_at": "2026-12-03T00:29:16+00:00",
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "cpp",
       "machine-learning",
@@ -4834,7 +5249,7 @@
     "level": "open",
     "posted_at": "2026-10-27T22:50:08+00:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "cpp",
@@ -4854,7 +5269,7 @@
     "level": "open",
     "posted_at": "2024-06-10T23:00:33+00:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "cpp",
@@ -4873,7 +5288,7 @@
     "level": "open",
     "posted_at": "2024-11-07T18:13:17+00:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "cpp",
@@ -4914,7 +5329,7 @@
     "level": "open",
     "posted_at": "2026-10-16T19:49:11+00:00",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-15",
     "skills": [
       "python",
       "cpp",

@@ -1,5 +1,5 @@
 {
-  "ran_at": "2026-12-07T22:59:10+00:00",
+  "ran_at": "2026-12-15T06:47:51+00:00",
   "rules": "31e3fed0fde3",
   "boards_ok": 133,
   "boards_failed": 3,
@@ -10,8 +10,8 @@
       "board": "stripe",
       "api_name": "Stripe",
       "status": "ok",
-      "jobs": 744,
-      "kept": 74
+      "jobs": 734,
+      "kept": 72
     },
     {
       "name": "GitLab",
@@ -19,8 +19,8 @@
       "board": "gitlab",
       "api_name": "GitLab",
       "status": "ok",
-      "jobs": 228,
-      "kept": 12
+      "jobs": 229,
+      "kept": 16
     },
     {
       "name": "Airbnb",
@@ -28,7 +28,7 @@
       "board": "airbnb",
       "api_name": "Airbnb",
       "status": "ok",
-      "jobs": 193,
+      "jobs": 176,
       "kept": 3
     },
     {
@@ -37,8 +37,8 @@
       "board": "anthropic",
       "api_name": "Anthropic",
       "status": "ok",
-      "jobs": 676,
-      "kept": 57
+      "jobs": 718,
+      "kept": 53
     },
     {
       "name": "Databricks",
@@ -46,8 +46,8 @@
       "board": "databricks",
       "api_name": "Databricks",
       "status": "ok",
-      "jobs": 838,
-      "kept": 20
+      "jobs": 792,
+      "kept": 19
     },
     {
       "name": "Figma",
@@ -55,7 +55,7 @@
       "board": "figma",
       "api_name": "Figma",
       "status": "ok",
-      "jobs": 134,
+      "jobs": 151,
       "kept": 18
     },
     {
@@ -64,7 +64,7 @@
       "board": "discord",
       "api_name": "Discord",
       "status": "ok",
-      "jobs": 31,
+      "jobs": 27,
       "kept": 0
     },
     {
@@ -73,8 +73,8 @@
       "board": "robinhood",
       "api_name": "Robinhood",
       "status": "ok",
-      "jobs": 177,
-      "kept": 18
+      "jobs": 187,
+      "kept": 19
     },
     {
       "name": "Coinbase",
@@ -82,8 +82,8 @@
       "board": "coinbase",
       "api_name": "Coinbase",
       "status": "ok",
-      "jobs": 253,
-      "kept": 14
+      "jobs": 229,
+      "kept": 11
     },
     {
       "name": "Dropbox",
@@ -91,8 +91,8 @@
       "board": "dropbox",
       "api_name": "Dropbox",
       "status": "ok",
-      "jobs": 79,
-      "kept": 5
+      "jobs": 80,
+      "kept": 4
     },
     {
       "name": "Pinterest",
@@ -100,8 +100,8 @@
       "board": "pinterest",
       "api_name": "Pinterest",
       "status": "ok",
-      "jobs": 145,
-      "kept": 11
+      "jobs": 138,
+      "kept": 9
     },
     {
       "name": "Lyft",
@@ -109,7 +109,7 @@
       "board": "lyft",
       "api_name": "Lyft",
       "status": "ok",
-      "jobs": 147,
+      "jobs": 148,
       "kept": 7
     },
     {
@@ -118,7 +118,7 @@
       "board": "instacart",
       "api_name": "Instacart",
       "status": "ok",
-      "jobs": 102,
+      "jobs": 103,
       "kept": 2
     },
     {
@@ -127,7 +127,7 @@
       "board": "reddit",
       "api_name": "Reddit",
       "status": "ok",
-      "jobs": 175,
+      "jobs": 178,
       "kept": 10
     },
     {
@@ -136,8 +136,8 @@
       "board": "twilio",
       "api_name": "Twilio",
       "status": "ok",
-      "jobs": 105,
-      "kept": 7
+      "jobs": 103,
+      "kept": 9
     },
     {
       "name": "Cloudflare",
@@ -145,8 +145,8 @@
       "board": "cloudflare",
       "api_name": "Cloudflare",
       "status": "ok",
-      "jobs": 539,
-      "kept": 24
+      "jobs": 555,
+      "kept": 23
     },
     {
       "name": "Datadog",
@@ -154,7 +154,7 @@
       "board": "datadog",
       "api_name": "Datadog",
       "status": "ok",
-      "jobs": 389,
+      "jobs": 399,
       "kept": 5
     },
     {
@@ -163,8 +163,8 @@
       "board": "mongodb",
       "api_name": "MongoDB",
       "status": "ok",
-      "jobs": 433,
-      "kept": 5
+      "jobs": 451,
+      "kept": 4
     },
     {
       "name": "Okta",
@@ -172,7 +172,7 @@
       "board": "okta",
       "api_name": "Okta",
       "status": "ok",
-      "jobs": 351,
+      "jobs": 341,
       "kept": 2
     },
     {
@@ -181,8 +181,8 @@
       "board": "asana",
       "api_name": "Asana",
       "status": "ok",
-      "jobs": 110,
-      "kept": 7
+      "jobs": 117,
+      "kept": 8
     },
     {
       "name": "Duolingo",
@@ -190,7 +190,7 @@
       "board": "duolingo",
       "api_name": "Duolingo",
       "status": "ok",
-      "jobs": 62,
+      "jobs": 61,
       "kept": 2
     },
     {
@@ -199,8 +199,8 @@
       "board": "scaleai",
       "api_name": "Scale AI",
       "status": "ok",
-      "jobs": 159,
-      "kept": 17
+      "jobs": 165,
+      "kept": 16
     },
     {
       "name": "Brex",
@@ -208,7 +208,7 @@
       "board": "brex",
       "api_name": "Brex",
       "status": "ok",
-      "jobs": 262,
+      "jobs": 280,
       "kept": 14
     },
     {
@@ -217,8 +217,8 @@
       "board": "affirm",
       "api_name": "Affirm",
       "status": "ok",
-      "jobs": 230,
-      "kept": 37
+      "jobs": 218,
+      "kept": 32
     },
     {
       "name": "Gusto, Inc.",
@@ -226,8 +226,8 @@
       "board": "gusto",
       "api_name": "Gusto, Inc.",
       "status": "ok",
-      "jobs": 83,
-      "kept": 1
+      "jobs": 85,
+      "kept": 2
     },
     {
       "name": "Samsara",
@@ -235,8 +235,8 @@
       "board": "samsara",
       "api_name": "Samsara",
       "status": "ok",
-      "jobs": 310,
-      "kept": 2
+      "jobs": 318,
+      "kept": 4
     },
     {
       "name": "Squarespace",
@@ -244,7 +244,7 @@
       "board": "squarespace",
       "api_name": "Squarespace",
       "status": "ok",
-      "jobs": 21,
+      "jobs": 24,
       "kept": 0
     },
     {
@@ -253,7 +253,7 @@
       "board": "airtable",
       "api_name": "Airtable",
       "status": "ok",
-      "jobs": 9,
+      "jobs": 11,
       "kept": 0
     },
     {
@@ -262,8 +262,8 @@
       "board": "vercel",
       "api_name": "Vercel",
       "status": "ok",
-      "jobs": 81,
-      "kept": 19
+      "jobs": 76,
+      "kept": 18
     },
     {
       "name": "Twitch",
@@ -271,7 +271,7 @@
       "board": "twitch",
       "api_name": "Twitch",
       "status": "ok",
-      "jobs": 53,
+      "jobs": 50,
       "kept": 10
     },
     {
@@ -280,8 +280,8 @@
       "board": "roblox",
       "api_name": "Roblox",
       "status": "ok",
-      "jobs": 259,
-      "kept": 15
+      "jobs": 249,
+      "kept": 14
     },
     {
       "name": "Waymo",
@@ -289,8 +289,8 @@
       "board": "waymo",
       "api_name": "Waymo",
       "status": "ok",
-      "jobs": 332,
-      "kept": 23
+      "jobs": 331,
+      "kept": 25
     },
     {
       "name": "Elastic",
@@ -298,8 +298,8 @@
       "board": "elastic",
       "api_name": "Elastic",
       "status": "ok",
-      "jobs": 372,
-      "kept": 7
+      "jobs": 331,
+      "kept": 12
     },
     {
       "name": "Chime Financial, Inc",
@@ -307,8 +307,8 @@
       "board": "chime",
       "api_name": "Chime Financial, Inc",
       "status": "ok",
-      "jobs": 78,
-      "kept": 9
+      "jobs": 76,
+      "kept": 8
     },
     {
       "name": "Flexport",
@@ -316,7 +316,7 @@
       "board": "flexport",
       "api_name": "Flexport",
       "status": "ok",
-      "jobs": 214,
+      "jobs": 226,
       "kept": 8
     },
     {
@@ -325,8 +325,8 @@
       "board": "faire",
       "api_name": "Faire",
       "status": "ok",
-      "jobs": 77,
-      "kept": 2
+      "jobs": 70,
+      "kept": 1
     },
     {
       "name": "Palantir",
@@ -334,8 +334,8 @@
       "board": "palantir",
       "api_name": null,
       "status": "ok",
-      "jobs": 302,
-      "kept": 77
+      "jobs": 310,
+      "kept": 79
     },
     {
       "name": "Spotify",
@@ -343,8 +343,8 @@
       "board": "spotify",
       "api_name": null,
       "status": "ok",
-      "jobs": 106,
-      "kept": 5
+      "jobs": 0,
+      "kept": 0
     },
     {
       "name": "Zoox",
@@ -352,7 +352,7 @@
       "board": "zoox",
       "api_name": null,
       "status": "ok",
-      "jobs": 247,
+      "jobs": 260,
       "kept": 22
     },
     {
@@ -361,8 +361,8 @@
       "board": "doordashusa",
       "api_name": "DoorDash USA",
       "status": "ok",
-      "jobs": 402,
-      "kept": 28
+      "jobs": 396,
+      "kept": 24
     },
     {
       "name": "Block",
@@ -370,8 +370,8 @@
       "board": "block",
       "api_name": "Block",
       "status": "ok",
-      "jobs": 180,
-      "kept": 6
+      "jobs": 181,
+      "kept": 11
     },
     {
       "name": "Toast",
@@ -379,8 +379,8 @@
       "board": "toast",
       "api_name": "Toast",
       "status": "ok",
-      "jobs": 275,
-      "kept": 4
+      "jobs": 258,
+      "kept": 6
     },
     {
       "name": "Carta",
@@ -388,7 +388,7 @@
       "board": "carta",
       "api_name": "Carta",
       "status": "ok",
-      "jobs": 76,
+      "jobs": 63,
       "kept": 0
     },
     {
@@ -397,7 +397,7 @@
       "board": "checkr",
       "api_name": "Checkr",
       "status": "ok",
-      "jobs": 35,
+      "jobs": 33,
       "kept": 0
     },
     {
@@ -406,7 +406,7 @@
       "board": "gemini",
       "api_name": "Gemini",
       "status": "ok",
-      "jobs": 7,
+      "jobs": 5,
       "kept": 0
     },
     {
@@ -415,7 +415,7 @@
       "board": "peloton",
       "api_name": "Peloton",
       "status": "ok",
-      "jobs": 45,
+      "jobs": 50,
       "kept": 0
     },
     {
@@ -433,8 +433,8 @@
       "board": "sofi",
       "api_name": "SoFi",
       "status": "ok",
-      "jobs": 58,
-      "kept": 1
+      "jobs": 62,
+      "kept": 0
     },
     {
       "name": "Betterment",
@@ -442,7 +442,7 @@
       "board": "betterment",
       "api_name": "Betterment",
       "status": "ok",
-      "jobs": 20,
+      "jobs": 19,
       "kept": 1
     },
     {
@@ -451,7 +451,7 @@
       "board": "lattice",
       "api_name": "Lattice",
       "status": "ok",
-      "jobs": 5,
+      "jobs": 7,
       "kept": 0
     },
     {
@@ -460,7 +460,7 @@
       "board": "mixpanel",
       "api_name": "Mixpanel",
       "status": "ok",
-      "jobs": 35,
+      "jobs": 42,
       "kept": 1
     },
     {
@@ -469,7 +469,7 @@
       "board": "pagerduty",
       "api_name": "PagerDuty",
       "status": "ok",
-      "jobs": 51,
+      "jobs": 52,
       "kept": 0
     },
     {
@@ -478,7 +478,7 @@
       "board": "newrelic",
       "api_name": "New Relic",
       "status": "ok",
-      "jobs": 39,
+      "jobs": 42,
       "kept": 0
     },
     {
@@ -496,8 +496,8 @@
       "board": "fivetran",
       "api_name": "Fivetran",
       "status": "ok",
-      "jobs": 179,
-      "kept": 2
+      "jobs": 170,
+      "kept": 3
     },
     {
       "name": "Cockroach Labs",
@@ -514,7 +514,7 @@
       "board": "singlestore",
       "api_name": "SingleStore",
       "status": "ok",
-      "jobs": 39,
+      "jobs": 38,
       "kept": 5
     },
     {
@@ -532,7 +532,7 @@
       "board": "circleci",
       "api_name": "CircleCI",
       "status": "ok",
-      "jobs": 16,
+      "jobs": 17,
       "kept": 1
     },
     {
@@ -541,7 +541,7 @@
       "board": "launchdarkly",
       "api_name": "LaunchDarkly",
       "status": "ok",
-      "jobs": 35,
+      "jobs": 32,
       "kept": 0
     },
     {
@@ -550,7 +550,7 @@
       "board": "calendly",
       "api_name": "Calendly",
       "status": "ok",
-      "jobs": 3,
+      "jobs": 2,
       "kept": 0
     },
     {
@@ -559,8 +559,8 @@
       "board": "intercom",
       "api_name": "Fin",
       "status": "ok",
-      "jobs": 130,
-      "kept": 3
+      "jobs": 148,
+      "kept": 0
     },
     {
       "name": "Labelbox",
@@ -568,7 +568,7 @@
       "board": "labelbox",
       "api_name": "Labelbox",
       "status": "ok",
-      "jobs": 14,
+      "jobs": 15,
       "kept": 1
     },
     {
@@ -577,7 +577,7 @@
       "board": "snorkelai",
       "api_name": "Snorkel AI",
       "status": "ok",
-      "jobs": 39,
+      "jobs": 40,
       "kept": 2
     },
     {
@@ -586,8 +586,8 @@
       "board": "flatironhealth",
       "api_name": "Flatiron Health",
       "status": "ok",
-      "jobs": 26,
-      "kept": 1
+      "jobs": 15,
+      "kept": 0
     },
     {
       "name": "Ginkgo Bioworks Inc.",
@@ -604,7 +604,7 @@
       "board": "recursionpharmaceuticals",
       "api_name": "Recursion",
       "status": "ok",
-      "jobs": 18,
+      "jobs": 26,
       "kept": 0
     },
     {
@@ -613,7 +613,7 @@
       "board": "omadahealth",
       "api_name": "Omada Health",
       "status": "ok",
-      "jobs": 29,
+      "jobs": 27,
       "kept": 0
     },
     {
@@ -622,7 +622,7 @@
       "board": "oscar",
       "api_name": "Oscar Health",
       "status": "ok",
-      "jobs": 170,
+      "jobs": 165,
       "kept": 1
     },
     {
@@ -631,7 +631,7 @@
       "board": "coursera",
       "api_name": "Coursera",
       "status": "ok",
-      "jobs": 34,
+      "jobs": 41,
       "kept": 0
     },
     {
@@ -646,7 +646,7 @@
       "board": "khanacademy",
       "api_name": "Khan Academy",
       "status": "ok",
-      "jobs": 6,
+      "jobs": 5,
       "kept": 0
     },
     {
@@ -655,7 +655,7 @@
       "board": "epicgames",
       "api_name": "Epic Games",
       "status": "ok",
-      "jobs": 117,
+      "jobs": 105,
       "kept": 3
     },
     {
@@ -664,8 +664,8 @@
       "board": "riotgames",
       "api_name": "Riot Games",
       "status": "ok",
-      "jobs": 191,
-      "kept": 1
+      "jobs": 193,
+      "kept": 3
     },
     {
       "name": "SpaceX",
@@ -673,8 +673,8 @@
       "board": "spacex",
       "api_name": "SpaceX",
       "status": "ok",
-      "jobs": 3395,
-      "kept": 198
+      "jobs": 3496,
+      "kept": 200
     },
     {
       "name": "Relativity Space",
@@ -682,7 +682,7 @@
       "board": "relativity",
       "api_name": "Relativity Space",
       "status": "ok",
-      "jobs": 412,
+      "jobs": 390,
       "kept": 7
     },
     {
@@ -691,8 +691,8 @@
       "board": "andurilindustries",
       "api_name": "Anduril Industries",
       "status": "ok",
-      "jobs": 2600,
-      "kept": 114
+      "jobs": 2627,
+      "kept": 121
     },
     {
       "name": "Nuro",
@@ -700,8 +700,8 @@
       "board": "nuro",
       "api_name": "Nuro",
       "status": "ok",
-      "jobs": 98,
-      "kept": 18
+      "jobs": 92,
+      "kept": 14
     },
     {
       "name": "Lucid Motors",
@@ -709,8 +709,8 @@
       "board": "lucidmotors",
       "api_name": "Lucid Motors",
       "status": "ok",
-      "jobs": 529,
-      "kept": 7
+      "jobs": 592,
+      "kept": 6
     },
     {
       "name": "Verkada",
@@ -718,7 +718,7 @@
       "board": "verkada",
       "api_name": "Verkada",
       "status": "ok",
-      "jobs": 342,
+      "jobs": 349,
       "kept": 12
     },
     {
@@ -727,8 +727,8 @@
       "board": "gomotive",
       "api_name": "Motive",
       "status": "ok",
-      "jobs": 185,
-      "kept": 6
+      "jobs": 179,
+      "kept": 4
     },
     {
       "name": "Natera",
@@ -736,7 +736,7 @@
       "board": "natera",
       "api_name": "Natera",
       "status": "ok",
-      "jobs": 223,
+      "jobs": 207,
       "kept": 0
     },
     {
@@ -745,7 +745,7 @@
       "board": "glossier",
       "api_name": "Glossier",
       "status": "ok",
-      "jobs": 11,
+      "jobs": 8,
       "kept": 0
     },
     {
@@ -754,7 +754,7 @@
       "board": "stitchfix",
       "api_name": "Stitch Fix",
       "status": "ok",
-      "jobs": 13,
+      "jobs": 12,
       "kept": 0
     },
     {
@@ -763,7 +763,7 @@
       "board": "smartsheet",
       "api_name": "Smartsheet",
       "status": "ok",
-      "jobs": 84,
+      "jobs": 77,
       "kept": 8
     },
     {
@@ -772,8 +772,8 @@
       "board": "zscaler",
       "api_name": "Zscaler",
       "status": "ok",
-      "jobs": 365,
-      "kept": 2
+      "jobs": 349,
+      "kept": 0
     },
     {
       "name": "Everpure",
@@ -781,8 +781,8 @@
       "board": "purestorage",
       "api_name": "Everpure",
       "status": "ok",
-      "jobs": 441,
-      "kept": 43
+      "jobs": 449,
+      "kept": 42
     },
     {
       "name": "Rubrik Job Board",
@@ -790,7 +790,7 @@
       "board": "rubrik",
       "api_name": "Rubrik Job Board",
       "status": "ok",
-      "jobs": 229,
+      "jobs": 226,
       "kept": 9
     },
     {
@@ -799,7 +799,7 @@
       "board": "wizinc",
       "api_name": "Wiz, Inc.",
       "status": "ok",
-      "jobs": 96,
+      "jobs": 80,
       "kept": 6
     },
     {
@@ -808,7 +808,7 @@
       "board": "tanium",
       "api_name": "Tanium",
       "status": "ok",
-      "jobs": 68,
+      "jobs": 69,
       "kept": 5
     },
     {
@@ -823,8 +823,8 @@
       "board": "scopely",
       "api_name": "Scopely",
       "status": "ok",
-      "jobs": 163,
-      "kept": 7
+      "jobs": 153,
+      "kept": 5
     },
     {
       "name": "Kickstarter PBC",
@@ -841,7 +841,7 @@
       "board": "gofundme",
       "api_name": "GoFundMe",
       "status": "ok",
-      "jobs": 27,
+      "jobs": 30,
       "kept": 2
     },
     {
@@ -850,7 +850,7 @@
       "board": "ripple",
       "api_name": "Ripple",
       "status": "ok",
-      "jobs": 102,
+      "jobs": 99,
       "kept": 0
     },
     {
@@ -859,7 +859,7 @@
       "board": "mercury",
       "api_name": "Mercury",
       "status": "ok",
-      "jobs": 65,
+      "jobs": 64,
       "kept": 2
     },
     {
@@ -868,7 +868,7 @@
       "board": "justworks",
       "api_name": "Justworks",
       "status": "ok",
-      "jobs": 94,
+      "jobs": 93,
       "kept": 1
     },
     {
@@ -877,7 +877,7 @@
       "board": "cultureamp",
       "api_name": "Culture Amp",
       "status": "ok",
-      "jobs": 21,
+      "jobs": 19,
       "kept": 0
     },
     {
@@ -886,7 +886,7 @@
       "board": "greenhouse",
       "api_name": "Greenhouse",
       "status": "ok",
-      "jobs": 17,
+      "jobs": 18,
       "kept": 3
     },
     {
@@ -895,7 +895,7 @@
       "board": "workato",
       "api_name": "Workato",
       "status": "ok",
-      "jobs": 50,
+      "jobs": 52,
       "kept": 0
     },
     {
@@ -904,8 +904,8 @@
       "board": "neo4j",
       "api_name": "Neo4j",
       "status": "ok",
-      "jobs": 57,
-      "kept": 20
+      "jobs": 58,
+      "kept": 17
     },
     {
       "name": "Together AI",
@@ -913,7 +913,7 @@
       "board": "togetherai",
       "api_name": "Together AI",
       "status": "ok",
-      "jobs": 87,
+      "jobs": 79,
       "kept": 3
     },
     {
@@ -922,7 +922,7 @@
       "board": "descript",
       "api_name": "Descript",
       "status": "ok",
-      "jobs": 11,
+      "jobs": 13,
       "kept": 3
     },
     {
@@ -931,7 +931,7 @@
       "board": "cresta",
       "api_name": "Cresta",
       "status": "ok",
-      "jobs": 68,
+      "jobs": 63,
       "kept": 2
     },
     {
@@ -940,7 +940,7 @@
       "board": "observeai",
       "api_name": "Observe.AI",
       "status": "ok",
-      "jobs": 10,
+      "jobs": 8,
       "kept": 1
     },
     {
@@ -949,7 +949,7 @@
       "board": "gongio",
       "api_name": "Gong.io",
       "status": "ok",
-      "jobs": 76,
+      "jobs": 70,
       "kept": 0
     },
     {
@@ -958,7 +958,7 @@
       "board": "6sense",
       "api_name": "6sense",
       "status": "ok",
-      "jobs": 38,
+      "jobs": 39,
       "kept": 0
     },
     {
@@ -967,7 +967,7 @@
       "board": "zoominfo",
       "api_name": "ZoomInfo Technologies LLC",
       "status": "ok",
-      "jobs": 90,
+      "jobs": 83,
       "kept": 0
     },
     {
@@ -982,7 +982,7 @@
       "board": "salesloft",
       "api_name": "Salesloft",
       "status": "ok",
-      "jobs": 16,
+      "jobs": 18,
       "kept": 1
     },
     {
@@ -991,8 +991,8 @@
       "board": "braze",
       "api_name": "Braze",
       "status": "ok",
-      "jobs": 381,
-      "kept": 9
+      "jobs": 397,
+      "kept": 5
     },
     {
       "name": "Klaviyo",
@@ -1000,7 +1000,7 @@
       "board": "klaviyo",
       "api_name": "Klaviyo",
       "status": "ok",
-      "jobs": 128,
+      "jobs": 127,
       "kept": 4
     },
     {
@@ -1018,7 +1018,7 @@
       "board": "fastly",
       "api_name": "Fastly",
       "status": "ok",
-      "jobs": 48,
+      "jobs": 53,
       "kept": 0
     },
     {
@@ -1027,7 +1027,7 @@
       "board": "netlify",
       "api_name": "Netlify",
       "status": "ok",
-      "jobs": 5,
+      "jobs": 4,
       "kept": 0
     },
     {
@@ -1036,7 +1036,7 @@
       "board": "grafanalabs",
       "api_name": "Grafana Labs",
       "status": "ok",
-      "jobs": 134,
+      "jobs": 118,
       "kept": 0
     },
     {
@@ -1054,16 +1054,16 @@
       "board": "adyen",
       "api_name": "Adyen",
       "status": "ok",
-      "jobs": 245,
-      "kept": 4
+      "jobs": 236,
+      "kept": 5
     },
     {
       "name": "Medium",
       "source": "greenhouse",
       "board": "medium",
-      "api_name": "Medium",
+      "api_name": null,
       "status": "ok",
-      "jobs": 2,
+      "jobs": 0,
       "kept": 0
     },
     {
@@ -1072,8 +1072,8 @@
       "board": "godaddy",
       "api_name": "GoDaddy",
       "status": "ok",
-      "jobs": 26,
-      "kept": 2
+      "jobs": 19,
+      "kept": 1
     },
     {
       "name": "Tripadvisor",
@@ -1081,7 +1081,7 @@
       "board": "tripadvisor",
       "api_name": "Tripadvisor",
       "status": "ok",
-      "jobs": 21,
+      "jobs": 23,
       "kept": 4
     },
     {
@@ -1099,7 +1099,7 @@
       "board": "celonis",
       "api_name": "Celonis",
       "status": "ok",
-      "jobs": 236,
+      "jobs": 250,
       "kept": 3
     },
     {
@@ -1108,7 +1108,7 @@
       "board": "n26",
       "api_name": "N26",
       "status": "ok",
-      "jobs": 26,
+      "jobs": 24,
       "kept": 1
     },
     {
@@ -1117,7 +1117,7 @@
       "board": "monzo",
       "api_name": "Monzo",
       "status": "ok",
-      "jobs": 65,
+      "jobs": 61,
       "kept": 1
     },
     {
@@ -1126,7 +1126,7 @@
       "board": "wise",
       "api_name": "Wise Worksite Field Sales",
       "status": "ok",
-      "jobs": 19,
+      "jobs": 18,
       "kept": 0
     },
     {
@@ -1135,7 +1135,7 @@
       "board": "gocardless",
       "api_name": "GoCardless",
       "status": "ok",
-      "jobs": 23,
+      "jobs": 26,
       "kept": 0
     },
     {
@@ -1144,8 +1144,8 @@
       "board": "deliveroo",
       "api_name": "Deliveroo",
       "status": "ok",
-      "jobs": 191,
-      "kept": 14
+      "jobs": 183,
+      "kept": 10
     },
     {
       "name": "HelloFresh",
@@ -1153,7 +1153,7 @@
       "board": "hellofresh",
       "api_name": "HelloFresh",
       "status": "ok",
-      "jobs": 349,
+      "jobs": 344,
       "kept": 1
     },
     {
@@ -1162,8 +1162,8 @@
       "board": "sumup",
       "api_name": "SumUp",
       "status": "ok",
-      "jobs": 359,
-      "kept": 3
+      "jobs": 334,
+      "kept": 4
     },
     {
       "name": "trivago",
@@ -1171,7 +1171,7 @@
       "board": "trivago",
       "api_name": "trivago",
       "status": "ok",
-      "jobs": 18,
+      "jobs": 15,
       "kept": 1
     },
     {
@@ -1180,7 +1180,7 @@
       "board": "contentful",
       "api_name": "Contentful",
       "status": "ok",
-      "jobs": 48,
+      "jobs": 47,
       "kept": 0
     },
     {
@@ -1189,7 +1189,7 @@
       "board": "outreach",
       "api_name": null,
       "status": "ok",
-      "jobs": 15,
+      "jobs": 13,
       "kept": 0
     },
     {
@@ -1198,7 +1198,7 @@
       "board": "veeva",
       "api_name": null,
       "status": "ok",
-      "jobs": 884,
+      "jobs": 874,
       "kept": 12
     },
     {
@@ -1216,8 +1216,8 @@
       "board": "sonarsource",
       "api_name": null,
       "status": "ok",
-      "jobs": 111,
-      "kept": 5
+      "jobs": 108,
+      "kept": 6
     }
   ]
 }
